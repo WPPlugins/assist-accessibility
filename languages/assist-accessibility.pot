@@ -1,0 +1,3726 @@
+# Copyright (C) 2026 AssistPress
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-16T15:22:01+00:00\n"
+"Project-Id-Version: Assist Accessibility 0.1\n"
+"Report-Msgid-Bugs-To: https://assistpress.com/\n"
+"X-Domain: assist-accessibility\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: assist-accessibility.php:3
+msgid "Assist Accessibility"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: assist-accessibility.php:4
+#: assist-accessibility.php:10
+msgid "https://assistpress.com/"
+msgstr ""
+
+#. Description of the plugin
+#: assist-accessibility.php:5
+msgid "Accessibility testing and remediation toolkit: WCAG 2.2-referenced content checks, media alt-text review, a manual review checklist, a contrast checker, optional front-end fixes and an accessibility statement generator. Automated checks find only some barriers."
+msgstr ""
+
+#. Author of the plugin
+#: assist-accessibility.php:9
+msgid "AssistPress"
+msgstr ""
+
+#. translators: 1: required PHP version, 2: required WordPress version.
+#: assist-accessibility.php:41
+#, php-format
+msgid "Assist Accessibility requires PHP %1$s and WordPress %2$s or newer. The plugin is not running."
+msgstr ""
+
+#: includes/Admin/ActionHandler.php:170
+msgid "Full-site scan (background)"
+msgstr ""
+
+#: includes/Admin/ActionHandler.php:244
+#: includes/Admin/Pages/StatementPage.php:38
+msgid "Accessibility Statement"
+msgstr ""
+
+#: includes/Admin/ActionHandler.php:405
+#: includes/API/AjaxController.php:64
+#: includes/API/RestController.php:278
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/Admin/EditorIntegration.php:108
+#: includes/Admin/Menu.php:95
+#: includes/Admin/PostListIntegration.php:82
+#: assets/js/editor-sidebar.js:245
+#: assets/js/editor-sidebar.js:246
+msgid "Accessibility"
+msgstr ""
+
+#: includes/Admin/EditorIntegration.php:143
+#: assets/js/editor-sidebar.js:209
+msgid "Not scanned yet."
+msgstr ""
+
+#: includes/Admin/EditorIntegration.php:145
+#: assets/js/editor-sidebar.js:211
+msgid "No automated issues found in the last scan."
+msgstr ""
+
+#. translators: %s: counts such as "2 errors, 1 warning".
+#: includes/Admin/EditorIntegration.php:148
+#: assets/js/editor-sidebar.js:214
+#, js-format,php-format
+msgid "Open issues: %s."
+msgstr ""
+
+#: includes/Admin/EditorIntegration.php:160
+#: templates/admin/scan.php:250
+#: assets/js/editor-sidebar.js:227
+msgid "Scan now"
+msgstr ""
+
+#: includes/Admin/EditorIntegration.php:163
+msgid "Scans the last saved version. Save your changes first."
+msgstr ""
+
+#: includes/Admin/EditorIntegration.php:165
+#: assets/js/editor-sidebar.js:223
+msgid "Save a draft to scan this content."
+msgstr ""
+
+#: includes/Admin/EditorIntegration.php:168
+msgid "View all issues for this item"
+msgstr ""
+
+#: includes/Admin/EditorIntegration.php:170
+msgid "Automated checks find only some barriers."
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:70
+msgid "Issue"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:71
+#: includes/Reports/CsvExporter.php:65
+#: templates/admin/dashboard.php:200
+#: templates/admin/help.php:88
+#: templates/admin/reports.php:126
+#: templates/admin/scan.php:169
+#: templates/admin/settings.php:121
+msgid "Severity"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:72
+#: templates/admin/diagnostics.php:65
+#: templates/admin/issue-detail.php:32
+#: templates/admin/reports.php:151
+msgid "Content"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:73
+#: templates/admin/help.php:89
+#: templates/admin/reports.php:127
+#: templates/admin/settings.php:122
+msgid "WCAG"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:74
+#: includes/Reports/CsvExporter.php:75
+#: templates/admin/issue-detail.php:61
+msgid "Element"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:75
+#: includes/Reports/CsvExporter.php:64
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:76
+#: templates/admin/issue-detail.php:80
+#: templates/admin/reports.php:156
+msgid "Last detected"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:91
+msgid "Table ordered by severity."
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:92
+msgid "Table ordered by content."
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:93
+msgid "Table ordered by date last detected."
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:113
+msgid "Dismiss as false positive"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:114
+msgid "Dismiss as reviewed and accessible"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:115
+msgid "Dismiss as not applicable"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:116
+msgid "Mark as remediated"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:117
+#: includes/Admin/ListTables/IssuesListTable.php:290
+msgid "Reopen"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:129
+#: includes/Admin/View.php:57
+#: templates/admin/help.php:59
+msgid "Open"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:130
+#: includes/Admin/View.php:58
+#: templates/admin/dashboard.php:39
+#: templates/admin/help.php:63
+#: templates/admin/issue-detail.php:87
+msgid "Dismissed"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:131
+msgid "Fixed"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:132
+msgid "All"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:172
+msgid "Filter by severity"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:173
+msgid "All severities"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:179
+msgid "Filter by content type"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:180
+msgid "All content types"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:186
+msgid "Filter by check"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:187
+msgid "All checks"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:193
+#: templates/admin/help.php:142
+msgid "Filter"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:247
+msgid "No open issues match these filters. Automated checks cover only some barriers, so manual review is still needed."
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:249
+msgid "No issues match these filters."
+msgstr ""
+
+#. translators: %s: issue message.
+#: includes/Admin/ListTables/IssuesListTable.php:264
+#, php-format
+msgid "Select issue: %s"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:278
+#: assets/js/editor-sidebar.js:122
+msgid "Details"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:283
+msgid "Edit content"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:293
+#: assets/js/editor-sidebar.js:121
+msgid "Dismiss…"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:324
+#: includes/Reports/ReportsService.php:127
+#: templates/admin/issue-detail.php:42
+msgid "(deleted content)"
+msgstr ""
+
+#: includes/Admin/ListTables/IssuesListTable.php:333
+#: includes/Reports/ReportsService.php:127
+#: templates/admin/scan.php:234
+msgid "(no title)"
+msgstr ""
+
+#: includes/Admin/ListTables/MediaListTable.php:73
+msgid "Thumbnail"
+msgstr ""
+
+#: includes/Admin/ListTables/MediaListTable.php:74
+msgid "Image"
+msgstr ""
+
+#: includes/Admin/ListTables/MediaListTable.php:75
+msgid "Default alt text"
+msgstr ""
+
+#: includes/Admin/ListTables/MediaListTable.php:76
+msgid "Review"
+msgstr ""
+
+#: includes/Admin/ListTables/MediaListTable.php:77
+msgid "Uploaded"
+msgstr ""
+
+#: includes/Admin/ListTables/MediaListTable.php:99
+msgid "All images"
+msgstr ""
+
+#: includes/Admin/ListTables/MediaListTable.php:100
+#: includes/Media/MediaAudit.php:43
+msgid "No alt text"
+msgstr ""
+
+#: includes/Admin/ListTables/MediaListTable.php:165
+msgid "Every image in the Media Library has default alt text."
+msgstr ""
+
+#: includes/Admin/ListTables/MediaListTable.php:167
+msgid "No images found."
+msgstr ""
+
+#: includes/Admin/ListTables/MediaListTable.php:194
+msgid "Edit in Media Library"
+msgstr ""
+
+#. translators: %s: attachment title.
+#: includes/Admin/ListTables/MediaListTable.php:223
+#, php-format
+msgid "Alt text for %s"
+msgstr ""
+
+#: includes/Admin/ListTables/MediaListTable.php:226
+msgid "Save"
+msgstr ""
+
+#: includes/Admin/ListTables/MediaListTable.php:240
+msgid "No automated concerns"
+msgstr ""
+
+#: includes/Admin/Pages/AbstractPage.php:125
+msgid "Sorry, you are not allowed to access this page."
+msgstr ""
+
+#: includes/Admin/Pages/DashboardPage.php:40
+msgid "Accessibility Dashboard"
+msgstr ""
+
+#: includes/Admin/Pages/DashboardPage.php:49
+#: includes/Plugin.php:173
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Admin/Pages/DiagnosticsPage.php:40
+msgid "Diagnostic Tools"
+msgstr ""
+
+#: includes/Admin/Pages/DiagnosticsPage.php:55
+#: templates/admin/diagnostics.php:82
+#: templates/admin/manual-review.php:18
+#: templates/admin/reports.php:85
+msgid "Pass"
+msgstr ""
+
+#: includes/Admin/Pages/DiagnosticsPage.php:56
+#: templates/admin/diagnostics.php:82
+msgid "Fail"
+msgstr ""
+
+#: includes/Admin/Pages/DiagnosticsPage.php:57
+#: templates/admin/diagnostics.php:56
+msgid "Enter two valid hex colours, for example #1E1B4B and #FFFFFF."
+msgstr ""
+
+#. translators: %s: contrast ratio, e.g. "4.54:1".
+#: includes/Admin/Pages/DiagnosticsPage.php:59
+#: templates/admin/diagnostics.php:54
+#, php-format
+msgid "Contrast ratio %s"
+msgstr ""
+
+#: includes/Admin/Pages/FixesPage.php:39
+msgid "Accessibility Fixes"
+msgstr ""
+
+#: includes/Admin/Pages/FixesPage.php:62
+msgid "Each fix addresses one common, well-understood barrier in theme or WordPress output. Every fix can be switched on or off on its own, and disabled fixes run no code at all."
+msgstr ""
+
+#: includes/Admin/Pages/FixesPage.php:63
+msgid "Fixes are a safety net, not a substitute for accessible themes and content. They cannot make a site conform to WCAG on their own; fixing the source is always better, and the scanner keeps reporting source problems either way."
+msgstr ""
+
+#: includes/Admin/Pages/FixesPage.php:65
+#: includes/Fixes/FixRegistry.php:63
+msgid "Safe"
+msgstr ""
+
+#: includes/Admin/Pages/FixesPage.php:65
+msgid "Adds missing attributes or hidden text only; no visible or behavioural change."
+msgstr ""
+
+#: includes/Admin/Pages/FixesPage.php:66
+#: includes/Fixes/FixRegistry.php:64
+msgid "Caution"
+msgstr ""
+
+#: includes/Admin/Pages/FixesPage.php:66
+msgid "Changes appearance or keyboard behaviour; check your site after enabling."
+msgstr ""
+
+#: includes/Admin/Pages/FixesPage.php:67
+#: includes/Admin/Pages/SettingsPage.php:54
+#: includes/Fixes/FixRegistry.php:65
+msgid "Advanced"
+msgstr ""
+
+#: includes/Admin/Pages/FixesPage.php:67
+msgid "Rewrites page output; may interact with caching or optimisation plugins."
+msgstr ""
+
+#: includes/Admin/Pages/HelpPage.php:37
+msgid "Help"
+msgstr ""
+
+#: includes/Admin/Pages/IssuesPage.php:40
+msgid "Content Issues"
+msgstr ""
+
+#: includes/Admin/Pages/IssuesPage.php:88
+msgid "Issues per page"
+msgstr ""
+
+#: includes/Admin/Pages/IssuesPage.php:147
+msgid "Run a scan"
+msgstr ""
+
+#: includes/Admin/Pages/IssuesPage.php:148
+msgid "Reports and export"
+msgstr ""
+
+#. translators: %s: content title.
+#: includes/Admin/Pages/IssuesPage.php:178
+#, php-format
+msgid "Showing issues for: %s"
+msgstr ""
+
+#: includes/Admin/Pages/IssuesPage.php:182
+msgid "Show all content"
+msgstr ""
+
+#: includes/Admin/Pages/IssuesPage.php:198
+msgid "Search issues"
+msgstr ""
+
+#: includes/Admin/Pages/IssuesPage.php:212
+msgid "That issue no longer exists. It may have been removed when its content was deleted."
+msgstr ""
+
+#: includes/Admin/Pages/IssuesPage.php:213
+#: templates/admin/issue-detail.php:22
+msgid "Back to issues"
+msgstr ""
+
+#: includes/Admin/Pages/ManualReviewPage.php:37
+msgid "Manual Review"
+msgstr ""
+
+#: includes/Admin/Pages/MediaPage.php:36
+msgid "Media Accessibility"
+msgstr ""
+
+#: includes/Admin/Pages/MediaPage.php:57
+msgid "Images per page"
+msgstr ""
+
+#: includes/Admin/Pages/MediaPage.php:78
+msgid "This is the default alt text stored with each image. WordPress uses it when an image is inserted, but the alt text in each post can differ, so post content is checked separately by the scanner. An empty default is fine for purely decorative images."
+msgstr ""
+
+#: includes/Admin/Pages/MediaPage.php:79
+msgid "Automated checks can only spot missing, filename-like, generic or very long alt text. Whether alt text actually describes the image always needs a person."
+msgstr ""
+
+#: includes/Admin/Pages/MediaPage.php:88
+msgid "Search images"
+msgstr ""
+
+#: includes/Admin/Pages/ReportsPage.php:41
+#: includes/Admin/Pages/SettingsPage.php:52
+msgid "Reports"
+msgstr ""
+
+#: includes/Admin/Pages/ScanPage.php:39
+msgid "Accessibility Scan"
+msgstr ""
+
+#: includes/Admin/Pages/ScanPage.php:60
+msgid "Starting scan…"
+msgstr ""
+
+#. translators: 1: processed items, 2: total items, 3: percent.
+#: includes/Admin/Pages/ScanPage.php:62
+#, php-format
+msgid "Scanned %1$s of %2$s items (%3$s%%)."
+msgstr ""
+
+#. translators: 1: processed items, 2: new or reopened issues, 3: issues no longer detected.
+#: includes/Admin/Pages/ScanPage.php:64
+#, php-format
+msgid "Scan complete: %1$s items scanned, %2$s new or reopened issues, %3$s issues no longer detected."
+msgstr ""
+
+#: includes/Admin/Pages/ScanPage.php:65
+msgid "Scan cancelled. Results for items already scanned are kept."
+msgstr ""
+
+#: includes/Admin/Pages/ScanPage.php:66
+msgid "Another scan batch is running (another tab or WP-Cron). Waiting…"
+msgstr ""
+
+#: includes/Admin/Pages/ScanPage.php:67
+msgid "The scan will continue in the background via WP-Cron. You can leave this page."
+msgstr ""
+
+#: includes/Admin/Pages/ScanPage.php:68
+msgid "The scan request failed. You can resume it, or continue it in the background."
+msgstr ""
+
+#: includes/Admin/Pages/ScanPage.php:69
+msgid "View issues"
+msgstr ""
+
+#: includes/Admin/Pages/SettingsPage.php:38
+#: includes/Plugin.php:172
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/Pages/SettingsPage.php:48
+msgid "General"
+msgstr ""
+
+#: includes/Admin/Pages/SettingsPage.php:49
+msgid "Scanner"
+msgstr ""
+
+#: includes/Admin/Pages/SettingsPage.php:50
+#: templates/admin/help.php:107
+msgid "Fixes"
+msgstr ""
+
+#: includes/Admin/Pages/SettingsPage.php:51
+msgid "Diagnostics"
+msgstr ""
+
+#: includes/Admin/Pages/SettingsPage.php:53
+msgid "Statement"
+msgstr ""
+
+#: includes/Admin/Pages/StatementPage.php:65
+msgid "An accessibility statement tells visitors how accessible your site is, what you know does not work yet, and how to reach you. Describe your real situation: the generator never claims conformance you have not established."
+msgstr ""
+
+#: includes/Admin/Pages/StatementPage.php:66
+msgid "This is not legal advice. Requirements differ by country and sector; check which rules apply to your organisation."
+msgstr ""
+
+#: includes/Admin/Pages/StatementPage.php:71
+msgid "Preview"
+msgstr ""
+
+#: includes/Admin/Pages/StatementPage.php:72
+msgid "Generated from the saved settings above. Save your changes first to update it."
+msgstr ""
+
+#: includes/Admin/Pages/StatementPage.php:77
+msgid "Publish it"
+msgstr ""
+
+#. translators: 1: page title, 2: status label.
+#: includes/Admin/Pages/StatementPage.php:83
+#, php-format
+msgid "Linked page: \"%1$s\" (%2$s). Creating a new draft does not change it."
+msgstr ""
+
+#: includes/Admin/Pages/StatementPage.php:90
+msgid "Edit page"
+msgstr ""
+
+#: includes/Admin/Pages/StatementPage.php:99
+msgid "Create a draft page with this statement"
+msgstr ""
+
+#: includes/Admin/Pages/StatementPage.php:103
+msgid "Or copy the HTML"
+msgstr ""
+
+#: includes/Admin/PostListIntegration.php:101
+#: templates/admin/scan.php:236
+msgid "Not scanned"
+msgstr ""
+
+#: includes/Admin/PostListIntegration.php:107
+msgid "No automated issues found"
+msgstr ""
+
+#: includes/Admin/PostListIntegration.php:144
+msgid "Scan accessibility"
+msgstr ""
+
+#. translators: %s: post title.
+#: includes/Admin/PostListIntegration.php:146
+#, php-format
+msgid "of \"%s\""
+msgstr ""
+
+#: includes/Admin/PostListIntegration.php:160
+msgid "Scan for accessibility issues"
+msgstr ""
+
+#. translators: %s: number of items.
+#: includes/Admin/PostListIntegration.php:208
+#, php-format
+msgid "Bulk scan of %s items"
+msgstr ""
+
+#: includes/Admin/PostListIntegration.php:229
+msgid "Another scan is already running. Wait for it to finish (see Accessibility > Accessibility Scan), then try again."
+msgstr ""
+
+#. translators: 1: scanned items, 2: new or reopened issues.
+#: includes/Admin/PostListIntegration.php:244
+#, php-format
+msgid "Scanned %1$s item: %2$s new or reopened issues."
+msgid_plural "Scanned %1$s items: %2$s new or reopened issues."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/View.php:59
+#: templates/admin/dashboard.php:45
+#: templates/admin/help.php:61
+#: templates/admin/reports.php:64
+msgid "Fixed (no longer detected)"
+msgstr ""
+
+#: includes/Admin/View.php:70
+msgid "False positive"
+msgstr ""
+
+#: includes/Admin/View.php:71
+msgid "Remediated (reopens if detected again)"
+msgstr ""
+
+#: includes/Admin/View.php:72
+msgid "Reviewed and confirmed accessible"
+msgstr ""
+
+#: includes/Admin/View.php:73
+#: templates/admin/manual-review.php:20
+#: templates/admin/reports.php:87
+msgid "Not applicable"
+msgstr ""
+
+#. translators: %s: number of errors.
+#: includes/Admin/View.php:113
+#, php-format
+msgid "%s error"
+msgid_plural "%s errors"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of warnings.
+#: includes/Admin/View.php:115
+#, php-format
+msgid "%s warning"
+msgid_plural "%s warnings"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of notices.
+#: includes/Admin/View.php:117
+#, php-format
+msgid "%s notice"
+msgid_plural "%s notices"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of manual review items.
+#: includes/Admin/View.php:119
+#, php-format
+msgid "%s to review"
+msgid_plural "%s to review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/View.php:160
+#: assets/js/editor-sidebar.js:192
+msgid "Issue dismissed."
+msgstr ""
+
+#: includes/Admin/View.php:161
+msgid "Selected issues dismissed."
+msgstr ""
+
+#: includes/Admin/View.php:162
+msgid "Issue reopened."
+msgstr ""
+
+#: includes/Admin/View.php:163
+msgid "Selected issues reopened."
+msgstr ""
+
+#: includes/Admin/View.php:164
+msgid "Alt text saved."
+msgstr ""
+
+#: includes/Admin/View.php:165
+msgid "Rendered page check finished. Results are below."
+msgstr ""
+
+#: includes/Admin/View.php:166
+msgid "Manual review saved."
+msgstr ""
+
+#: includes/Admin/View.php:167
+msgid "Draft statement page created. Review and edit it before publishing."
+msgstr ""
+
+#: includes/Admin/View.php:168
+msgid "Scan complete."
+msgstr ""
+
+#: includes/Admin/View.php:169
+msgid "Full-site scan started in the background. It continues via WP-Cron while the site gets traffic."
+msgstr ""
+
+#: includes/Admin/View.php:170
+msgid "All scan results were deleted."
+msgstr ""
+
+#: includes/Admin/View.php:171
+msgid "All manual review answers were deleted."
+msgstr ""
+
+#: includes/Admin/View.php:172
+msgid "Settings restored to their defaults."
+msgstr ""
+
+#: includes/Admin/View.php:173
+msgid "Front-end diagnostics turned on for your account."
+msgstr ""
+
+#: includes/Admin/View.php:174
+msgid "Front-end diagnostics turned off for your account."
+msgstr ""
+
+#: includes/Admin/View.php:175
+msgid "The action could not be completed. Please try again."
+msgstr ""
+
+#: includes/Admin/View.php:176
+msgid "Nothing was selected."
+msgstr ""
+
+#: includes/Admin/View.php:215
+msgid "Automated checks can detect only some accessibility barriers, and some findings need human judgement. A clean result does not mean content is accessible or conforms to WCAG; combine these checks with manual review and testing with assistive technology."
+msgstr ""
+
+#: includes/API/AjaxController.php:78
+msgid "No content types are selected for scanning."
+msgstr ""
+
+#: includes/API/AjaxController.php:83
+#: templates/admin/scan.php:21
+msgid "Full-site scan"
+msgstr ""
+
+#: includes/API/AjaxController.php:143
+msgid "Sorry, you are not allowed to scan this item."
+msgstr ""
+
+#: includes/API/RestController.php:54
+msgid "Object ID."
+msgstr ""
+
+#: includes/API/RestController.php:74
+msgid "Issue status to return."
+msgstr ""
+
+#: includes/API/RestController.php:107
+msgid "Dismissal reason."
+msgstr ""
+
+#: includes/API/RestController.php:114
+msgid "Optional note."
+msgstr ""
+
+#: includes/API/RestController.php:157
+msgid "Invalid content ID."
+msgstr ""
+
+#: includes/API/RestController.php:173
+msgid "Invalid issue ID."
+msgstr ""
+
+#: includes/API/RestController.php:212
+msgid "This content type is not selected for scanning in the plugin settings."
+msgstr ""
+
+#: includes/API/RestController.php:241
+msgid "The issue could not be dismissed."
+msgstr ""
+
+#: includes/API/RestController.php:257
+msgid "The issue could not be reopened."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:116
+msgid "Page language is declared"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:122
+msgid "Page has a title"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:128
+msgid "Zoom is not disabled"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:134
+msgid "Main landmark present"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:140
+msgid "Images have an alt attribute"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:146
+msgid "Links have an accessible name"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:152
+msgid "Buttons have an accessible name"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:158
+msgid "Form fields have labels"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:164
+msgid "Fields not labelled only by placeholder text"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:170
+msgid "Heading outline"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:176
+msgid "Referenced IDs are unique"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:182
+msgid "No positive tabindex"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:188
+msgid "Frames have a title"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:194
+msgid "Hidden content is not focusable"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:200
+msgid "Text contrast (approximate)"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:265
+msgid "Accessibility diagnostics: on"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:265
+msgid "Accessibility diagnostics: off"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:268
+msgid "Turn off accessibility diagnostics"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:268
+msgid "Turn on accessibility diagnostics (only you will see them)"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:295
+msgid "Accessibility diagnostics"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:296
+msgid "Hide"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:297
+msgid "Show"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:298
+msgid "Automated checks of this rendered page. They find only some barriers, and some findings need human judgement. Only you can see this panel, and it switches itself off after 8 hours."
+msgstr ""
+
+#. translators: 1: errors, 2: warnings, 3: notices.
+#: includes/Diagnostics/FrontendDiagnostics.php:300
+#, php-format
+msgid "Findings: %1$s errors, %2$s warnings, %3$s notices."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:301
+msgid "Run checks again"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:302
+#: templates/admin/diagnostics.php:112
+msgid "Turn off diagnostics"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:303
+msgid "Highlight"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:304
+msgid "Clear highlight"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:305
+msgid "Element highlighted on the page."
+msgstr ""
+
+#. translators: %s: number of checks.
+#: includes/Diagnostics/FrontendDiagnostics.php:307
+#, php-format
+msgid "No findings from %s checks"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:308
+#: includes/Scanner/Rules/Severity.php:31
+msgid "Error"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:309
+#: includes/Scanner/Rules/Severity.php:32
+msgid "Warning"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:310
+#: includes/Scanner/Rules/Severity.php:33
+msgid "Notice"
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:311
+msgid "The <html> element has no lang attribute."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:312
+msgid "The page has an empty <title>."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:313
+msgid "The viewport meta tag prevents or limits zooming."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:314
+msgid "No <main> element or role=\"main\" landmark was found."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:315
+msgid "Image has no alt attribute."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:316
+msgid "Link has no accessible name."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:317
+msgid "Button has no accessible name."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:318
+msgid "Form field has no label."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:319
+msgid "Form field relies on placeholder text instead of a label."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:320
+msgid "Heading has no text."
+msgstr ""
+
+#. translators: 1: previous level, 2: current level.
+#: includes/Diagnostics/FrontendDiagnostics.php:322
+#, php-format
+msgid "Heading level jumps from %1$s to %2$s."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:323
+msgid "The page has no level 1 heading."
+msgstr ""
+
+#. translators: 1: id value, 2: number of elements.
+#: includes/Diagnostics/FrontendDiagnostics.php:325
+#, php-format
+msgid "id \"%1$s\" is used by %2$s elements and is referenced by a label or ARIA attribute."
+msgstr ""
+
+#. translators: %s: tabindex value.
+#: includes/Diagnostics/FrontendDiagnostics.php:327
+#, php-format
+msgid "Element has tabindex=\"%s\"."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:328
+msgid "Frame has no title."
+msgstr ""
+
+#: includes/Diagnostics/FrontendDiagnostics.php:329
+msgid "Keyboard-focusable element is hidden from assistive technology (aria-hidden)."
+msgstr ""
+
+#. translators: 1: measured ratio, 2: required ratio.
+#: includes/Diagnostics/FrontendDiagnostics.php:331
+#, php-format
+msgid "Text contrast %1$s is below the required %2$s."
+msgstr ""
+
+#: includes/Fixes/Library/CommentFieldLabelFix.php:28
+msgid "Comment form labels"
+msgstr ""
+
+#: includes/Fixes/Library/CommentFieldLabelFix.php:29
+msgid "Gives the comment, name, email and website fields an accessible name when a theme has replaced WordPress's labelled fields with unlabelled ones."
+msgstr ""
+
+#: includes/Fixes/Library/CommentFieldLabelFix.php:30
+msgid "Filters comment_form_fields. A field is only changed when its markup has no <label> and no aria-label/aria-labelledby; core's default comment form is already labelled and is left as is. Visible labels are still better than aria-label, so consider fixing the theme too."
+msgstr ""
+
+#: includes/Fixes/Library/CommentFieldLabelFix.php:58
+msgid "Name"
+msgstr ""
+
+#: includes/Fixes/Library/CommentFieldLabelFix.php:59
+msgid "Email"
+msgstr ""
+
+#: includes/Fixes/Library/CommentFieldLabelFix.php:60
+msgid "Website"
+msgstr ""
+
+#: includes/Fixes/Library/CommentFieldLabelFix.php:61
+msgid "Comment"
+msgstr ""
+
+#: includes/Fixes/Library/DocumentAttributesFix.php:35
+msgid "Page language and direction fallback"
+msgstr ""
+
+#: includes/Fixes/Library/DocumentAttributesFix.php:36
+msgid "Makes sure the <html> element declares the site language (lang) and, on right-to-left sites, the text direction (dir), so screen readers use the correct pronunciation and reading order."
+msgstr ""
+
+#: includes/Fixes/Library/DocumentAttributesFix.php:37
+msgid "Only adds an attribute when it is missing; it never changes a value your theme already set. Works through the language_attributes filter, with a tiny script as a fallback for themes that hard-code the <html> tag."
+msgstr ""
+
+#: includes/Fixes/Library/EmptySearchMessageFix.php:28
+msgid "Empty search feedback"
+msgstr ""
+
+#: includes/Fixes/Library/EmptySearchMessageFix.php:29
+msgid "When someone submits the search form without typing anything, shows the search results page with a \"please enter a search term\" title instead of silently loading the blog home page."
+msgstr ""
+
+#: includes/Fixes/Library/EmptySearchMessageFix.php:30
+msgid "Hooks pre_get_posts for the main front-end query only when the s parameter is present but empty. The theme's own search template and \"nothing found\" message are used, and the page title explains what happened. Off by default because it changes how empty searches behave."
+msgstr ""
+
+#: includes/Fixes/Library/EmptySearchMessageFix.php:82
+msgid "Search: please enter a search term"
+msgstr ""
+
+#: includes/Fixes/Library/FocusOutlineFix.php:30
+msgid "Visible focus outline"
+msgstr ""
+
+#: includes/Fixes/Library/FocusOutlineFix.php:31
+msgid "Adds a clear outline around links, buttons and form fields when they receive keyboard focus, overriding themes that remove the browser default."
+msgstr ""
+
+#: includes/Fixes/Library/FocusOutlineFix.php:32
+msgid "Uses :focus-visible, so mouse clicks do not show the outline in modern browsers. The CSS uses !important to beat themes that set \"outline: none\", which is why this is marked Caution: it deliberately overrides your theme's focus styling. The colour is set in Settings > Fixes; check it has at least 3:1 contrast against your backgrounds with the Contrast Checker."
+msgstr ""
+
+#: includes/Fixes/Library/ReadMoreContextFix.php:30
+msgid "Descriptive \"Read more\" links"
+msgstr ""
+
+#: includes/Fixes/Library/ReadMoreContextFix.php:31
+msgid "Adds the post title as screen-reader-only text to WordPress \"(more…)\" and excerpt \"Read more\" links, so a list of links no longer reads as \"more, more, more\"."
+msgstr ""
+
+#: includes/Fixes/Library/ReadMoreContextFix.php:32
+msgid "Filters the_content_more_link and excerpt_more. The added text is visually hidden, so the page looks the same. Links that already include the post title, screen-reader text or an ARIA name are left alone. Custom \"Read more\" links printed directly by a theme template are not affected."
+msgstr ""
+
+#: includes/Fixes/Library/SearchFieldLabelFix.php:28
+msgid "Search form labels"
+msgstr ""
+
+#: includes/Fixes/Library/SearchFieldLabelFix.php:29
+msgid "Gives the search field and an icon-only search button an accessible name when the theme's search form has none."
+msgstr ""
+
+#: includes/Fixes/Library/SearchFieldLabelFix.php:30
+msgid "Filters get_search_form(). Adds aria-label only when the field has no <label>, aria-label or aria-labelledby, and only to buttons with no text. WordPress's default search form and the Search block already have labels and are left untouched. Search forms that do not use get_search_form() are not affected."
+msgstr ""
+
+#: includes/Fixes/Library/SearchFieldLabelFix.php:57
+msgctxt "search field label"
+msgid "Search for:"
+msgstr ""
+
+#: includes/Fixes/Library/SearchFieldLabelFix.php:58
+msgctxt "search button label"
+msgid "Search"
+msgstr ""
+
+#: includes/Fixes/Library/SkipLinkFix.php:30
+msgid "Skip link"
+msgstr ""
+
+#: includes/Fixes/Library/SkipLinkFix.php:31
+msgid "Adds a \"Skip to content\" link that becomes visible when it receives keyboard focus, so keyboard and screen reader users can jump past the header and menus."
+msgstr ""
+
+#: includes/Fixes/Library/SkipLinkFix.php:32
+msgid "The link is printed at wp_body_open (or inserted by a small script if the theme does not call wp_body_open). It targets the element ID set in Settings > Fixes, otherwise the first main landmark found. It removes itself if the theme already has a skip link or no target exists, and is not added on block themes, where WordPress core adds its own."
+msgstr ""
+
+#: includes/Fixes/Library/SkipLinkFix.php:57
+#: includes/Fixes/Library/SkipLinkFix.php:72
+msgid "Skip to content"
+msgstr ""
+
+#: includes/Fixes/Library/TabindexNormalizeFix.php:29
+msgid "Remove positive tabindex"
+msgstr ""
+
+#: includes/Fixes/Library/TabindexNormalizeFix.php:30
+msgid "Changes any tabindex greater than 0 to 0 in the browser, so the keyboard tab order follows the page's reading order again."
+msgstr ""
+
+#: includes/Fixes/Library/TabindexNormalizeFix.php:31
+msgid "Runs a small script after the page loads and on content added later. Elements stay keyboard-focusable; only their position in the tab sequence changes. Marked Caution because a site may rely on a custom tab order on purpose. The real fix is to remove positive tabindex from the markup: the scanner reports each instance under \"Positive tabindex value\"."
+msgstr ""
+
+#: includes/Fixes/Library/ViewportScalingFix.php:28
+msgid "Allow zooming on mobile"
+msgstr ""
+
+#: includes/Fixes/Library/ViewportScalingFix.php:29
+msgid "Removes user-scalable=no and restrictive maximum-scale values from the viewport meta tag so people can pinch-zoom on phones and tablets."
+msgstr ""
+
+#: includes/Fixes/Library/ViewportScalingFix.php:30
+msgid "Uses the page output buffer that WordPress 6.9 and later provide for themes and plugins, and rewrites only the viewport <meta> tags in the page head; nothing else in the page is changed. Because it changes the final page output, it is marked Advanced: check your pages after enabling it, especially with caching or optimisation plugins. Removing maximum-scale=1 can also bring back iOS's automatic zoom on focused form fields."
+msgstr ""
+
+#: includes/Fixes/Library/ViewportScalingFix.php:52
+msgid "Requires WordPress 6.9 or later."
+msgstr ""
+
+#: includes/Media/MediaAudit.php:44
+msgid "Add alt text unless every use of this image is purely decorative."
+msgstr ""
+
+#: includes/Media/MediaAudit.php:47
+msgid "Unedited filename"
+msgstr ""
+
+#: includes/Media/MediaAudit.php:48
+msgid "The alt text looks like the file name rather than a description."
+msgstr ""
+
+#: includes/Media/MediaAudit.php:51
+msgid "Too generic"
+msgstr ""
+
+#: includes/Media/MediaAudit.php:52
+msgid "Words like \"image\" or \"photo\" do not describe what the image shows."
+msgstr ""
+
+#: includes/Media/MediaAudit.php:55
+msgid "Very long"
+msgstr ""
+
+#: includes/Media/MediaAudit.php:56
+msgid "Long alt text is hard to listen to. Consider a shorter alt plus a caption or nearby text for detail."
+msgstr ""
+
+#: includes/Media/MediaColumn.php:36
+msgid "Alt text"
+msgstr ""
+
+#: includes/Media/MediaColumn.php:58
+msgid "Set"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:63
+msgid "Issue ID"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:66
+msgid "Rule ID"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:67
+msgid "Rule"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:68
+msgid "WCAG criterion"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:69
+msgid "WCAG level"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:70
+msgid "Message"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:71
+#: includes/Reports/CsvExporter.php:171
+msgid "Content ID"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:72
+#: includes/Reports/CsvExporter.php:172
+msgid "Content title"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:73
+#: includes/Reports/CsvExporter.php:173
+#: templates/admin/reports.php:103
+msgid "Content type"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:74
+#: includes/Reports/CsvExporter.php:174
+msgid "URL"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:76
+msgid "First detected (UTC)"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:77
+#: includes/Reports/CsvExporter.php:180
+msgid "Last detected (UTC)"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:78
+msgid "Resolved (UTC)"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:79
+msgid "Dismissal reason"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:80
+msgid "Dismissal note"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:175
+#: templates/admin/dashboard.php:18
+#: templates/admin/reports.php:152
+msgid "Errors"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:176
+#: templates/admin/dashboard.php:19
+#: templates/admin/reports.php:153
+msgid "Warnings"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:177
+#: templates/admin/dashboard.php:20
+#: templates/admin/reports.php:154
+msgid "Notices"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:178
+#: includes/Scanner/Rules/Severity.php:34
+#: templates/admin/dashboard.php:21
+#: templates/admin/dashboard.php:103
+#: templates/admin/reports.php:155
+msgid "Manual review"
+msgstr ""
+
+#: includes/Reports/CsvExporter.php:179
+#: templates/admin/dashboard.php:201
+#: templates/admin/reports.php:104
+#: templates/admin/reports.php:128
+#: templates/admin/scan.php:221
+msgid "Open issues"
+msgstr ""
+
+#: includes/Scanner/Engine/Scanner.php:62
+msgid "Content item not found."
+msgstr ""
+
+#: includes/Scanner/Engine/Scanner.php:65
+msgid "Scan results cannot be stored."
+msgstr ""
+
+#: includes/Scanner/Engine/ScanScheduler.php:66
+msgid "Once every 30 days"
+msgstr ""
+
+#: includes/Scanner/Engine/ScanScheduler.php:170
+#: templates/admin/settings.php:91
+msgid "Scheduled full-site scan"
+msgstr ""
+
+#: includes/Scanner/Rendered/PageLevelChecks.php:29
+msgid "Page has no title"
+msgstr ""
+
+#: includes/Scanner/Rendered/PageLevelChecks.php:30
+msgid "Page language not set"
+msgstr ""
+
+#: includes/Scanner/Rendered/PageLevelChecks.php:31
+msgid "Zoom disabled by the viewport tag"
+msgstr ""
+
+#: includes/Scanner/Rendered/PageLevelChecks.php:32
+msgid "No main landmark"
+msgstr ""
+
+#: includes/Scanner/Rendered/PageLevelChecks.php:48
+msgid "The page has no title (or an empty one), so browser tabs, history and screen readers cannot identify it."
+msgstr ""
+
+#: includes/Scanner/Rendered/PageLevelChecks.php:53
+msgid "The html element has no lang attribute, so screen readers may read the page with the wrong pronunciation."
+msgstr ""
+
+#: includes/Scanner/Rendered/PageLevelChecks.php:62
+msgid "The viewport tag prevents or limits zooming (user-scalable=no or a low maximum-scale)."
+msgstr ""
+
+#: includes/Scanner/Rendered/PageLevelChecks.php:67
+msgid "The page has no main landmark (<main> or role=\"main\"), so screen reader users cannot jump to the content."
+msgstr ""
+
+#: includes/Scanner/Rendered/RenderedPageScanner.php:64
+msgid "Home page"
+msgstr ""
+
+#: includes/Scanner/Rendered/RenderedPageScanner.php:74
+msgid "Posts page"
+msgstr ""
+
+#. translators: %s: content type name, e.g. "Post".
+#: includes/Scanner/Rendered/RenderedPageScanner.php:100
+#, php-format
+msgid "Latest %s"
+msgstr ""
+
+#. translators: %s: content type name, e.g. "Products".
+#: includes/Scanner/Rendered/RenderedPageScanner.php:119
+#, php-format
+msgid "%s archive"
+msgstr ""
+
+#: includes/Scanner/Rendered/RenderedPageScanner.php:137
+msgid "Category archive"
+msgstr ""
+
+#: includes/Scanner/Rendered/RenderedPageScanner.php:145
+msgid "Search results"
+msgstr ""
+
+#: includes/Scanner/Rendered/RenderedPageScanner.php:151
+msgid "Page not found (404)"
+msgstr ""
+
+#: includes/Scanner/Rendered/RenderedPageScanner.php:226
+msgid "Redirects to another site; not checked."
+msgstr ""
+
+#. translators: %s: content type.
+#: includes/Scanner/Rendered/RenderedPageScanner.php:239
+#, php-format
+msgid "Not an HTML page (%s); not checked."
+msgstr ""
+
+#: includes/Scanner/Rendered/RenderedPageScanner.php:254
+msgid "Too many redirects; not checked."
+msgstr ""
+
+#: includes/Scanner/Rendered/RenderedPageScanner.php:279
+msgid "Not checked: the time budget for this run was used up."
+msgstr ""
+
+#. translators: 1: HTTP status received, 2: status expected.
+#: includes/Scanner/Rendered/RenderedPageScanner.php:289
+#, php-format
+msgid "Unexpected HTTP status %1$d (expected %2$d)."
+msgstr ""
+
+#: includes/Scanner/Rules/Aria/AriaHiddenFocusable.php:36
+msgid "aria-hidden on focusable content"
+msgstr ""
+
+#: includes/Scanner/Rules/Aria/AriaHiddenFocusable.php:37
+msgid "An element with aria-hidden=\"true\" is focusable, or contains a focusable descendant (a link, button, or form field). Keyboard users can still tab to it, but screen readers are told to skip it entirely -- an invisible, confusing focus stop."
+msgstr ""
+
+#: includes/Scanner/Rules/Aria/AriaHiddenFocusable.php:42
+msgid "Remove aria-hidden from the element (or from its focusable descendant), or also remove the descendant from the tab order (e.g. tabindex=\"-1\") if it is genuinely meant to be hidden from everyone."
+msgstr ""
+
+#: includes/Scanner/Rules/Aria/AriaHiddenFocusable.php:43
+msgid "Focusability is determined from static markup only; a descendant made focusable purely by JavaScript at runtime will not be detected here. Closed modal dialogs (role=\"dialog\" or aria-modal=\"true\") are not reported, because they are normally hidden by a stylesheet until opened; the check cannot read stylesheets, so use the diagnostics panel to confirm on a live page."
+msgstr ""
+
+#. translators: %s: tag name.
+#: includes/Scanner/Rules/Aria/AriaHiddenFocusable.php:77
+#, php-format
+msgid "<%s> is focusable but has aria-hidden=\"true\"."
+msgstr ""
+
+#. translators: %s: tag name of the focusable descendant.
+#: includes/Scanner/Rules/Aria/AriaHiddenFocusable.php:92
+#, php-format
+msgid "Focusable <%s> is inside an aria-hidden=\"true\" container."
+msgstr ""
+
+#: includes/Scanner/Rules/Aria/InvalidAriaRole.php:127
+msgid "Invalid ARIA role"
+msgstr ""
+
+#: includes/Scanner/Rules/Aria/InvalidAriaRole.php:128
+msgid "A role=\"...\" attribute value is not a recognized WAI-ARIA role. Assistive technology ignores unrecognized roles and falls back to the element's native role (or none at all)."
+msgstr ""
+
+#: includes/Scanner/Rules/Aria/InvalidAriaRole.php:133
+msgid "Use a valid ARIA role, or remove the role attribute if the element's native semantics are already correct."
+msgstr ""
+
+#: includes/Scanner/Rules/Aria/InvalidAriaRole.php:134
+msgid "This only checks whether the role name exists in the ARIA specification, not whether it is the *appropriate* role for this element or how it is used."
+msgstr ""
+
+#. translators: %s: the invalid role value.
+#: includes/Scanner/Rules/Aria/InvalidAriaRole.php:174
+#, php-format
+msgid "role=\"%s\" is not a recognized ARIA role."
+msgstr ""
+
+#: includes/Scanner/Rules/Category.php:35
+msgid "Images"
+msgstr ""
+
+#: includes/Scanner/Rules/Category.php:36
+msgid "Headings"
+msgstr ""
+
+#: includes/Scanner/Rules/Category.php:37
+msgid "Links"
+msgstr ""
+
+#: includes/Scanner/Rules/Category.php:38
+msgid "Tables"
+msgstr ""
+
+#: includes/Scanner/Rules/Category.php:39
+#: includes/Support/ManualReviewChecklist.php:34
+msgid "Forms"
+msgstr ""
+
+#: includes/Scanner/Rules/Category.php:40
+msgid "Iframes"
+msgstr ""
+
+#: includes/Scanner/Rules/Category.php:41
+msgid "ARIA"
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/ButtonNoAccessibleName.php:35
+msgid "Button has no accessible name"
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/ButtonNoAccessibleName.php:36
+msgid "A <button>, submit/reset/image input, or role=\"button\" element has no text, value, alt, aria-label, or title, so it announces only as an unlabeled \"button\"."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/ButtonNoAccessibleName.php:41
+msgid "Add visible button text, a value attribute (for input buttons), or an aria-label."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/ButtonNoAccessibleName.php:42
+msgid "This checks whether any accessible name exists, not whether it clearly describes what the button does."
+msgstr ""
+
+#. translators: %s: element descriptor, e.g. "button" or "input[type=button]".
+#: includes/Scanner/Rules/Forms/ButtonNoAccessibleName.php:84
+#, php-format
+msgid "%s has no accessible name."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/DuplicateFormIds.php:34
+msgid "Duplicate form control id"
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/DuplicateFormIds.php:35
+msgid "More than one form control (input, select, or textarea) in the content shares the same id attribute. A <label for> or aria-* reference to that id can only ever point at the first control, so the others lose their label."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/DuplicateFormIds.php:42
+msgid "Give each form control a unique id."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/DuplicateFormIds.php:43
+msgid "This only sees ids inside the scanned content, not the full rendered page, so a collision with an id added by the theme or another plugin elsewhere on the page will not be caught (front-end diagnostics check the whole page). A duplicate is only a real barrier when something references the id."
+msgstr ""
+
+#. translators: %s: the duplicated id attribute value.
+#: includes/Scanner/Rules/Forms/DuplicateFormIds.php:79
+#, php-format
+msgid "Duplicate form control id \"%s\"."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/FieldMissingLabel.php:36
+msgid "Form field missing a label"
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/FieldMissingLabel.php:37
+msgid "A text field, textarea, select, checkbox, or radio control has no associated <label>, aria-label, or aria-labelledby, so screen reader users aren't told what to enter."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/FieldMissingLabel.php:42
+msgid "Add a <label for=\"...\"> that matches the field's id, or an aria-label attribute."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/FieldMissingLabel.php:43
+msgid "Fields labelled only by placeholder text are reported separately, as a warning. A title attribute is accepted as a name, though a visible label is still better. Fields hidden with inline styles or aria-hidden (for example anti-spam honeypots) are skipped; fields hidden by a stylesheet cannot be detected and may be reported."
+msgstr ""
+
+#. translators: 1: field type/tag, 2: field name attribute.
+#: includes/Scanner/Rules/Forms/FieldMissingLabel.php:104
+#, php-format
+msgid "%1$s field \"%2$s\" has no label."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/FieldMissingLabel.php:106
+#: includes/Scanner/Rules/Forms/FieldPlaceholderOnly.php:74
+msgid "unnamed"
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/FieldPlaceholderOnly.php:37
+msgid "Field labelled only by placeholder text"
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/FieldPlaceholderOnly.php:38
+msgid "A form field has placeholder text but no label. The hint disappears as soon as the user types, and placeholder text is often low contrast."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/FieldPlaceholderOnly.php:43
+msgid "Add a visible <label> for the field. The placeholder can stay as an example of the expected input."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/FieldPlaceholderOnly.php:44
+msgid "Browsers expose the placeholder as the accessible name, so screen readers usually announce it. The check cannot tell whether visible text next to the field already explains what to enter."
+msgstr ""
+
+#. translators: 1: placeholder text, 2: field name attribute.
+#: includes/Scanner/Rules/Forms/FieldPlaceholderOnly.php:72
+#, php-format
+msgid "Field \"%2$s\" is labelled only by its placeholder \"%1$s\"."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/OrphanedLabel.php:35
+msgid "Label not connected to a field"
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/OrphanedLabel.php:36
+msgid "A <label for=\"...\"> attribute references an id that doesn't exist in the content, so the label is not programmatically associated with any form control."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/OrphanedLabel.php:41
+msgid "Fix the \"for\" attribute so it matches the target field's id, or wrap the field inside the <label> element instead."
+msgstr ""
+
+#: includes/Scanner/Rules/Forms/OrphanedLabel.php:42
+msgid "This only sees ids inside the scanned content; if the target field genuinely lives elsewhere on the rendered page (e.g. injected by a widget), this may be a false positive."
+msgstr ""
+
+#. translators: %s: the "for" attribute value that doesn't match any id.
+#: includes/Scanner/Rules/Forms/OrphanedLabel.php:69
+#, php-format
+msgid "Label references missing field id \"%s\"."
+msgstr ""
+
+#: includes/Scanner/Rules/Headings/EmptyHeading.php:34
+msgid "Empty heading"
+msgstr ""
+
+#: includes/Scanner/Rules/Headings/EmptyHeading.php:35
+msgid "A heading element (h1-h6) has no content. Empty headings are announced by screen readers as blank landmarks, which is confusing."
+msgstr ""
+
+#: includes/Scanner/Rules/Headings/EmptyHeading.php:40
+msgid "Add heading text, or remove the empty heading element if it isn't needed."
+msgstr ""
+
+#: includes/Scanner/Rules/Headings/EmptyHeading.php:41
+msgid "This only detects headings with zero content; it does not evaluate whether existing heading text is well-written."
+msgstr ""
+
+#. translators: %s: heading tag name, e.g. "h2".
+#: includes/Scanner/Rules/Headings/EmptyHeading.php:69
+#, php-format
+msgid "Empty <%s> heading."
+msgstr ""
+
+#: includes/Scanner/Rules/Headings/HeadingNoAccessibleText.php:34
+msgid "Heading has no accessible text"
+msgstr ""
+
+#: includes/Scanner/Rules/Headings/HeadingNoAccessibleText.php:35
+msgid "The heading contains only non-text content (such as an icon or an image with no alt text), so it announces nothing to screen reader users even though it isn't literally empty."
+msgstr ""
+
+#: includes/Scanner/Rules/Headings/HeadingNoAccessibleText.php:40
+msgid "Add visible heading text, alt text on a contained image, or an aria-label on the heading."
+msgstr ""
+
+#: includes/Scanner/Rules/Headings/HeadingNoAccessibleText.php:41
+msgid "This checks whether any accessible text is present, not whether it accurately summarizes the section."
+msgstr ""
+
+#. translators: %s: heading tag name, e.g. "h2".
+#: includes/Scanner/Rules/Headings/HeadingNoAccessibleText.php:73
+#, php-format
+msgid "<%s> heading has no accessible text."
+msgstr ""
+
+#: includes/Scanner/Rules/Headings/SkippedHeadingLevel.php:35
+msgid "Skipped heading level"
+msgstr ""
+
+#: includes/Scanner/Rules/Headings/SkippedHeadingLevel.php:36
+msgid "A heading level jumps by more than one step (for example H2 directly to H4), which can make the document outline harder to follow with a screen reader."
+msgstr ""
+
+#: includes/Scanner/Rules/Headings/SkippedHeadingLevel.php:41
+msgid "Use the next heading level down instead of skipping one, or restructure the section."
+msgstr ""
+
+#: includes/Scanner/Rules/Headings/SkippedHeadingLevel.php:42
+msgid "This only sees heading levels inside the scanned content, not the full page (theme header/footer headings aren't visible to it), and a skip is sometimes a deliberate, reasonable structural choice -- treat this as a prompt to double-check, not an automatic error."
+msgstr ""
+
+#. translators: 1: previous heading level e.g. "H2", 2: current heading level e.g. "H4".
+#: includes/Scanner/Rules/Headings/SkippedHeadingLevel.php:66
+#, php-format
+msgid "Heading level jumps from H%1$d to H%2$d."
+msgstr ""
+
+#: includes/Scanner/Rules/Iframes/MissingTitle.php:34
+msgid "Iframe missing a title"
+msgstr ""
+
+#: includes/Scanner/Rules/Iframes/MissingTitle.php:35
+msgid "An <iframe> has no title attribute, or the title attribute is empty, so screen reader users have no description of the embedded content before entering the frame."
+msgstr ""
+
+#: includes/Scanner/Rules/Iframes/MissingTitle.php:40
+msgid "Add a short, descriptive title attribute, e.g. title=\"YouTube video: product demo\"."
+msgstr ""
+
+#: includes/Scanner/Rules/Iframes/MissingTitle.php:41
+msgid "This checks whether a title attribute is present and non-empty, not whether its wording accurately describes the embedded content."
+msgstr ""
+
+#. translators: %s: iframe source URL.
+#: includes/Scanner/Rules/Iframes/MissingTitle.php:69
+#, php-format
+msgid "Iframe (%s) has no title."
+msgstr ""
+
+#: includes/Scanner/Rules/Iframes/MissingTitle.php:70
+#: includes/Scanner/Rules/Images/MissingAlt.php:63
+msgid "unknown source"
+msgstr ""
+
+#: includes/Scanner/Rules/Images/AltEqualsFilename.php:39
+msgid "Alt text is an unedited filename"
+msgstr ""
+
+#: includes/Scanner/Rules/Images/AltEqualsFilename.php:40
+msgid "The alt text is a raw filename (for example \"IMG_2043.jpg\" or \"DSC-0042\"), which usually means it was filled in automatically and never written to describe the image."
+msgstr ""
+
+#: includes/Scanner/Rules/Images/AltEqualsFilename.php:45
+msgid "Replace the alt text with a short description of what the image shows or does, or use alt=\"\" if the image is purely decorative."
+msgstr ""
+
+#: includes/Scanner/Rules/Images/AltEqualsFilename.php:46
+msgid "Descriptive filenames used as alt text are intentionally not flagged, so some weak alt text will be missed. Whether any alt text is accurate always needs a human check."
+msgstr ""
+
+#. translators: %s: alt text.
+#: includes/Scanner/Rules/Images/AltEqualsFilename.php:73
+#, php-format
+msgid "Alt text \"%s\" looks like an unedited filename."
+msgstr ""
+
+#: includes/Scanner/Rules/Images/LinkedImageNoAccessibleName.php:34
+msgid "Linked image has no accessible name"
+msgstr ""
+
+#: includes/Scanner/Rules/Images/LinkedImageNoAccessibleName.php:35
+msgid "A link containing only an image needs its accessible name to come from somewhere: the image's alt text, or an aria-label/aria-labelledby/title on the link itself. When none of those are present, screen reader users hear an unlabeled link."
+msgstr ""
+
+#: includes/Scanner/Rules/Images/LinkedImageNoAccessibleName.php:40
+msgid "Add descriptive alt text to the image (describing the link's destination, not just the picture), or add an aria-label to the link."
+msgstr ""
+
+#: includes/Scanner/Rules/Images/LinkedImageNoAccessibleName.php:41
+msgid "This only checks whether an accessible name exists, not whether it meaningfully describes where the link goes."
+msgstr ""
+
+#. translators: %s: link destination URL.
+#: includes/Scanner/Rules/Images/LinkedImageNoAccessibleName.php:72
+#, php-format
+msgid "Linked image with no accessible name (link to %s)."
+msgstr ""
+
+#: includes/Scanner/Rules/Images/LinkedImageNoAccessibleName.php:73
+msgid "unknown destination"
+msgstr ""
+
+#: includes/Scanner/Rules/Images/MissingAlt.php:34
+msgid "Image missing alt attribute"
+msgstr ""
+
+#: includes/Scanner/Rules/Images/MissingAlt.php:35
+msgid "Every <img> and image-type form input needs an alt attribute. An empty alt (\"\") is valid for decorative images; a missing attribute is not."
+msgstr ""
+
+#: includes/Scanner/Rules/Images/MissingAlt.php:40
+msgid "Add an alt attribute describing the image's purpose, or alt=\"\" if the image is purely decorative."
+msgstr ""
+
+#: includes/Scanner/Rules/Images/MissingAlt.php:41
+msgid "This check can tell whether an alt attribute exists, but it cannot judge whether alt text (once added) actually describes the image."
+msgstr ""
+
+#. translators: %s: image source path.
+#: includes/Scanner/Rules/Images/MissingAlt.php:62
+#, php-format
+msgid "Image (%s) has no alt attribute."
+msgstr ""
+
+#: includes/Scanner/Rules/Images/MissingAlt.php:74
+msgid "Image input (type=\"image\") has no alt attribute."
+msgstr ""
+
+#: includes/Scanner/Rules/Images/SuspiciousAltText.php:34
+msgid "Suspicious generic alt text"
+msgstr ""
+
+#: includes/Scanner/Rules/Images/SuspiciousAltText.php:35
+msgid "The alt text is a generic word like \"image\" or \"photo\", or looks like an unedited camera/export filename (e.g. \"DSC_0001\", \"IMG_1234\"), which does not describe what the image actually shows."
+msgstr ""
+
+#: includes/Scanner/Rules/Images/SuspiciousAltText.php:40
+msgid "Rewrite the alt text to describe the image's content or purpose in context."
+msgstr ""
+
+#: includes/Scanner/Rules/Images/SuspiciousAltText.php:41
+msgid "This only matches a small known list of generic terms and filename-style patterns; it will miss vague alt text that doesn't match those patterns."
+msgstr ""
+
+#. translators: %s: alt text.
+#: includes/Scanner/Rules/Images/SuspiciousAltText.php:69
+#, php-format
+msgid "Alt text \"%s\" is too generic to be useful."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/EmptyLink.php:35
+msgid "Empty link"
+msgstr ""
+
+#: includes/Scanner/Rules/Links/EmptyLink.php:36
+msgid "A link has no text content and no accessible name (aria-label, aria-labelledby, or title), so it announces nothing to screen reader users."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/EmptyLink.php:41
+msgid "Add link text, or an aria-label describing the link's destination."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/EmptyLink.php:42
+msgid "This checks whether any accessible name exists, not whether it meaningfully describes where the link goes."
+msgstr ""
+
+#. translators: %s: link destination URL.
+#: includes/Scanner/Rules/Links/EmptyLink.php:75
+#, php-format
+msgid "Empty link with no accessible name (href=\"%s\")."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/GenericLinkText.php:55
+msgid "Generic link text"
+msgstr ""
+
+#: includes/Scanner/Rules/Links/GenericLinkText.php:56
+msgid "The link text (e.g. \"click here\" or \"read more\") doesn't describe where the link goes. Screen reader users often navigate by pulling up a list of links out of context, where generic text like this is meaningless."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/GenericLinkText.php:61
+msgid "Rewrite the link text to describe its destination (e.g. \"Read the full accessibility report\" instead of \"read more\"), or add visually-hidden context text inside the link."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/GenericLinkText.php:62
+msgid "This only matches a fixed list of common generic phrases; other vague link text will not be caught, and context provided outside the link itself cannot be evaluated."
+msgstr ""
+
+#. translators: %s: the generic link text found.
+#: includes/Scanner/Rules/Links/GenericLinkText.php:94
+#, php-format
+msgid "Generic link text: \"%s\"."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/JavascriptHref.php:33
+msgid "javascript: link"
+msgstr ""
+
+#: includes/Scanner/Rules/Links/JavascriptHref.php:34
+msgid "The link uses href=\"javascript:...\" instead of a real URL. This is unreliable for keyboard and assistive-technology users and provides no fallback if JavaScript fails."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/JavascriptHref.php:39
+msgid "Use a real href with a working fallback, or use a <button> element for actions that don't navigate anywhere."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/JavascriptHref.php:40
+msgid "A javascript: href is a strong smell rather than a guaranteed failure -- some implementations do remain keyboard-operable, so verify with a keyboard before treating this as a hard blocker."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/JavascriptHref.php:60
+msgid "Link uses a javascript: href instead of a real URL."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/NewWindowLink.php:37
+msgid "Link opens a new tab without warning"
+msgstr ""
+
+#: includes/Scanner/Rules/Links/NewWindowLink.php:38
+msgid "A link opens in a new tab or window (target=\"_blank\"), but its text does not say so. Unexpected new windows can disorient people, especially screen reader and screen magnifier users, and break the Back button."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/NewWindowLink.php:43
+msgid "Add a warning to the link, for example \"(opens in a new tab)\", visible or as screen-reader-only text. Or let the link open in the same tab."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/NewWindowLink.php:44
+msgid "Opening a new tab is not a failure at level A or AA. The check only looks for a warning in the link's accessible name and description, so a warning given elsewhere nearby is not recognised."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/NewWindowLink.php:63
+msgid "new tab"
+msgstr ""
+
+#: includes/Scanner/Rules/Links/NewWindowLink.php:64
+msgid "new window"
+msgstr ""
+
+#. translators: %s: link text.
+#: includes/Scanner/Rules/Links/NewWindowLink.php:117
+#, php-format
+msgid "Link \"%s\" opens in a new tab without warning."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/PositiveTabindexLink.php:35
+msgid "Positive tabindex value"
+msgstr ""
+
+#: includes/Scanner/Rules/Links/PositiveTabindexLink.php:36
+msgid "An element has a tabindex greater than zero, which overrides the natural (source-order) tab sequence and typically makes keyboard navigation unpredictable."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/PositiveTabindexLink.php:41
+msgid "Remove the positive tabindex and rely on source order, or restructure the markup so the natural order matches the intended focus order."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/PositiveTabindexLink.php:42
+msgid "This flags the presence of a positive tabindex; it cannot determine whether the resulting tab order is actually confusing in your specific layout."
+msgstr ""
+
+#. translators: 1: tag name, 2: tabindex value.
+#: includes/Scanner/Rules/Links/PositiveTabindexLink.php:67
+#, php-format
+msgid "<%1$s> has tabindex=\"%2$s\"."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/UrlAsLinkText.php:33
+msgid "Raw URL used as link text"
+msgstr ""
+
+#: includes/Scanner/Rules/Links/UrlAsLinkText.php:34
+msgid "The link's visible text is a raw URL rather than a description, which is often read out character-by-character by screen readers."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/UrlAsLinkText.php:39
+msgid "Replace the URL with descriptive text about the link's destination, where the context allows it."
+msgstr ""
+
+#: includes/Scanner/Rules/Links/UrlAsLinkText.php:40
+msgid "A raw URL is sometimes exactly what should be shown (e.g. telling a reader what address to type); this is a low-severity notice, not a hard error, for that reason."
+msgstr ""
+
+#. translators: %s: the URL used as link text.
+#: includes/Scanner/Rules/Links/UrlAsLinkText.php:63
+#, php-format
+msgid "Link text is a raw URL: \"%s\"."
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/EmptyHeaderCell.php:33
+msgid "Empty table header cell"
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/EmptyHeaderCell.php:34
+msgid "A <th> header cell has no text content, so it announces nothing when a screen reader reports the row/column heading for a data cell."
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/EmptyHeaderCell.php:39
+msgid "Add header text, or use a <td> instead if the cell genuinely has no heading role."
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/EmptyHeaderCell.php:40
+msgid "An empty header is visually empty too, so sighted users also get no header for that column or row: a usability problem more than a mismatch between what is seen and what is announced, hence a warning. The top-left corner cell of a two-way table is not reported. Confirm the column or row needs a header before adding one."
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/EmptyHeaderCell.php:96
+msgid "Empty table header cell."
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/MissingCaption.php:36
+msgid "Data table without a caption"
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/MissingCaption.php:37
+msgid "A data table has no caption or other name, so screen reader users navigating by table do not hear what it contains."
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/MissingCaption.php:42
+msgid "Add a caption that says what the table contains: in the Table block, turn on the caption; in HTML, add a <caption> element as the first child of the table."
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/MissingCaption.php:43
+msgid "Captions are recommended, not required. Layout tables, tables named with aria-label or aria-labelledby, tables in a figure with a caption, tables directly after a heading, and tables with fewer than two data rows are not reported."
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/MissingCaption.php:103
+msgid "Data table has no caption."
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/MissingHeaderCells.php:38
+msgid "Table without header cells"
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/MissingHeaderCells.php:39
+msgid "A table with more than one row and more than one column has no <th> header cells, so screen readers cannot announce row/column relationships as a user moves between cells."
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/MissingHeaderCells.php:44
+msgid "Mark the first row and/or column as <th> header cells with an appropriate scope attribute."
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/MissingHeaderCells.php:45
+msgid "This cannot reliably tell a genuine data table apart from a table used purely for visual layout, so it is a warning to review rather than an automatic error."
+msgstr ""
+
+#: includes/Scanner/Rules/Tables/MissingHeaderCells.php:85
+msgid "Table has multiple rows and columns but no header cells."
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:33
+msgid "Not yet assessed"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:34
+msgid "Partially conformant"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:35
+msgid "Not conformant"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:36
+msgid "Fully conformant"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:59
+msgid "Self-evaluation by our own team"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:60
+msgid "Evaluation by an external accessibility specialist"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:61
+msgid "Automated testing tools, which can detect only some types of accessibility barriers"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:62
+msgid "Testing with people with disabilities"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:82
+msgid "Our commitment"
+msgstr ""
+
+#. translators: 1: organization name, 2: website address.
+#: includes/Statement/StatementGenerator.php:86
+#, php-format
+msgid "%1$s is committed to making %2$s accessible to as many people as possible, including people with disabilities."
+msgstr ""
+
+#. translators: 1: website, 2: standard, e.g. "WCAG 2.2", 3: level, e.g. "AA".
+#: includes/Statement/StatementGenerator.php:97
+#, php-format
+msgid "%1$s is fully conformant with %2$s level %3$s. Fully conformant means that the content fully conforms to the standard without any exceptions."
+msgstr ""
+
+#. translators: 1: website, 2: standard, 3: level.
+#: includes/Statement/StatementGenerator.php:101
+#, php-format
+msgid "%1$s is partially conformant with %2$s level %3$s. Partially conformant means that some parts of the content do not fully conform to the standard."
+msgstr ""
+
+#. translators: 1: website, 2: standard, 3: level.
+#: includes/Statement/StatementGenerator.php:105
+#, php-format
+msgid "%1$s is not yet conformant with %2$s level %3$s. Some content does not conform to the standard, and we are working to fix this."
+msgstr ""
+
+#. translators: 1: website, 2: standard, 3: level.
+#: includes/Statement/StatementGenerator.php:109
+#, php-format
+msgid "The conformance of %1$s with %2$s level %3$s has not yet been fully assessed. We are working towards meeting this standard."
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:113
+#: templates/admin/statement-form.php:68
+msgid "Conformance status"
+msgstr ""
+
+#. translators: %s: standard name, e.g. "WCAG 2.2".
+#: includes/Statement/StatementGenerator.php:117
+#, php-format
+msgid "The Web Content Accessibility Guidelines (%s) define requirements for designers and developers to improve accessibility for people with disabilities."
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:128
+#: templates/admin/statement-form.php:90
+msgid "Known limitations"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:129
+msgid "Despite our efforts, some content may not yet be fully accessible. These are the known limitations:"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:143
+msgid "How we assessed accessibility"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:144
+msgid "We assessed the accessibility of this website using the following approaches:"
+msgstr ""
+
+#. translators: %s: email address.
+#: includes/Statement/StatementGenerator.php:152
+#, php-format
+msgid "Email: %s"
+msgstr ""
+
+#. translators: %s: phone number.
+#: includes/Statement/StatementGenerator.php:156
+#, php-format
+msgid "Phone: %s"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:162
+msgid "We welcome your feedback on the accessibility of this website. If you encounter an accessibility barrier, please let us know:"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:164
+msgid "We welcome your feedback on the accessibility of this website. If you encounter an accessibility barrier, please contact us."
+msgstr ""
+
+#. translators: %s: response time, e.g. "5 business days".
+#: includes/Statement/StatementGenerator.php:169
+#, php-format
+msgid "We try to respond to feedback within %s."
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:175
+msgid "Feedback"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:183
+#: templates/admin/statement-form.php:104
+msgid "Additional information"
+msgstr ""
+
+#: includes/Statement/StatementGenerator.php:192
+msgid "Date of this statement"
+msgstr ""
+
+#. translators: %s: date.
+#: includes/Statement/StatementGenerator.php:196
+#, php-format
+msgid "This statement was last reviewed on %s."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:29
+msgid "Keyboard"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:30
+msgid "Visual"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:31
+msgid "Screen readers"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:32
+msgid "Multimedia"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:33
+msgid "Motion"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:35
+msgid "Authentication"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:47
+msgid "Everything works with a keyboard alone"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:47
+msgid "Unplug the mouse. Use Tab, Shift+Tab, Enter, Space and the arrow keys to reach and operate every link, button, menu, form and widget."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:48
+msgid "Focus is never trapped"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:48
+msgid "You can always Tab (or Escape) out of menus, modals, embedded players and other widgets."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:49
+msgid "Keyboard focus is always visible"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:49
+msgid "While tabbing, you can always see which element has focus."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:50
+msgid "Focus order is logical"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:50
+msgid "Focus moves through the page in an order that matches its meaning and layout."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:51
+msgid "Focused elements are not hidden"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:51
+msgid "Sticky headers, cookie banners and chat widgets never completely cover the element that has focus."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:52
+msgid "Repeated blocks can be skipped"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:52
+msgid "A skip link or proper landmarks let keyboard users bypass the header and navigation."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:55
+msgid "Text has enough contrast"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:55
+msgid "Normal text has at least 4.5:1 contrast with its background, large text at least 3:1. Check text over images and gradients too; the Contrast Checker helps."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:56
+msgid "Controls and graphics have enough contrast"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:56
+msgid "Form field borders, focus indicators, icons and chart elements have at least 3:1 contrast."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:57
+msgid "Text can be zoomed to 200%"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:57
+msgid "Zoom the browser to 200%: no content is cut off, overlaps or becomes unusable."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:58
+msgid "Content reflows on narrow screens"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:58
+msgid "At 320 CSS pixels wide (400% zoom on a 1280px screen) content fits without horizontal scrolling, except for things like maps or data tables."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:59
+msgid "Increased text spacing does not break content"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:59
+msgid "With larger line, paragraph, letter and word spacing applied, no text is clipped or overlapping."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:60
+msgid "Colour is not the only signal"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:60
+msgid "Links in text, required fields, errors and chart data are distinguishable without relying on colour alone."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:63
+msgid "Alt text is accurate"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:63
+msgid "Informative images describe their content or purpose; decorative images have empty alt text. Automated checks cannot judge accuracy."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:64
+msgid "Headings and landmarks match the page structure"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:64
+msgid "Using a screen reader's headings and landmarks lists, the page outline makes sense."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:65
+msgid "Link purpose is clear in context"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:65
+msgid "Each link's text, together with its surrounding sentence or heading, explains where it goes."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:66
+msgid "Pages have descriptive titles"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:66
+msgid "Each page's <title> identifies the page and the site."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:67
+msgid "Status messages are announced"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:67
+msgid "Messages like \"Added to cart\" or \"3 results found\" are announced by screen readers without moving focus."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:68
+msgid "Changes of language are marked"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:68
+msgid "Passages in a different language from the page use a lang attribute so they are pronounced correctly."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:71
+msgid "Videos have accurate captions"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:71
+msgid "Pre-recorded video with speech has synchronized, accurate captions (auto-generated captions usually need editing)."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:72
+msgid "Important visual information in video is described"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:72
+msgid "Video has audio description, or a text alternative, for visual information not conveyed by the soundtrack."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:73
+msgid "Audio-only content has a transcript"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:73
+msgid "Podcasts and other audio-only recordings have a text transcript."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:74
+msgid "Auto-playing audio can be stopped"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:74
+msgid "Audio that plays automatically for more than 3 seconds can be paused or muted independently of the system volume."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:77
+msgid "Moving content can be paused"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:77
+msgid "Carousels, animations, tickers and auto-updating content that last more than 5 seconds can be paused, stopped or hidden."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:78
+msgid "Nothing flashes more than three times per second"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:78
+msgid "No content flashes more than three times in any one-second period."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:79
+msgid "Motion respects the reduced-motion setting"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:79
+msgid "With the operating system's \"reduce motion\" setting on, non-essential animation triggered by interaction is turned off (an AAA criterion, but a common need)."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:82
+msgid "Fields have visible labels and instructions"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:82
+msgid "Every field has a persistent visible label; required fields and formats are explained before submission."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:83
+msgid "Errors are identified in text"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:83
+msgid "Submit forms with mistakes: each error is described in text and tied to its field."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:84
+msgid "Error messages suggest a fix"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:84
+msgid "Where a correction is known (e.g. an email format), the message says how to fix it."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:85
+msgid "Information is not requested twice"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:85
+msgid "In multi-step processes, information already entered is filled in or selectable rather than typed again."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:86
+msgid "Click targets are big enough"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:86
+msgid "Buttons, links and controls are at least 24 by 24 CSS pixels, or have enough space around them."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:87
+msgid "Dragging has a simple alternative"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:87
+msgid "Anything done by dragging (sliders, sortable lists, maps) can also be done with single clicks or taps."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:88
+msgid "Help is in a consistent place"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:88
+msgid "Contact details, chat or help links appear in the same relative place on every page that offers them."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:91
+msgid "Logging in needs no puzzle or memory test"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:91
+msgid "Login does not require solving a puzzle or transcribing characters without an alternative; pasting and password managers work."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:92
+msgid "Time limits can be extended"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:92
+msgid "Users are warned before a session times out and can extend it, or the time limit can be turned off."
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:93
+msgid "CAPTCHAs have an accessible alternative"
+msgstr ""
+
+#: includes/Support/ManualReviewChecklist.php:93
+msgid "Any CAPTCHA offers a non-visual alternative (for example audio) or is replaced by an invisible check."
+msgstr ""
+
+#: templates/admin/dashboard.php:26
+msgid "Open automated findings"
+msgstr ""
+
+#: templates/admin/dashboard.php:52
+msgid "Scan coverage"
+msgstr ""
+
+#. translators: 1: number of scanned items, 2: number of items in scope.
+#: templates/admin/dashboard.php:58
+#, php-format
+msgid "%1$s of %2$s content items in scope have been scanned at least once."
+msgstr ""
+
+#. translators: 1: processed count, 2: total count.
+#: templates/admin/dashboard.php:71
+#, php-format
+msgid "A scan is in progress: %1$s of %2$s items processed."
+msgstr ""
+
+#. translators: 1: scan label, 2: date/time, 3: items processed.
+#: templates/admin/dashboard.php:84
+#, php-format
+msgid "Last run: %1$s, finished %2$s (%3$s items)."
+msgstr ""
+
+#: templates/admin/dashboard.php:91
+msgid "(cancelled before completion)"
+msgstr ""
+
+#: templates/admin/dashboard.php:96
+msgid "No full-site scan has been run yet."
+msgstr ""
+
+#: templates/admin/dashboard.php:98
+msgid "Content scans cover post content only. Theme templates, menus, widgets, shortcodes and dynamic blocks are not included; use front-end diagnostics to check a full rendered page."
+msgstr ""
+
+#: templates/admin/dashboard.php:99
+msgid "Go to Accessibility Scan"
+msgstr ""
+
+#. translators: 1: reviewed items, 2: total items.
+#: templates/admin/dashboard.php:110
+#, php-format
+msgid "%1$s of %2$s checklist items reviewed."
+msgstr ""
+
+#. translators: %s: count.
+#: templates/admin/dashboard.php:121
+#, php-format
+msgid "Pass: %s"
+msgstr ""
+
+#. translators: %s: count.
+#: templates/admin/dashboard.php:127
+#, php-format
+msgid "Needs attention: %s"
+msgstr ""
+
+#. translators: %s: count.
+#: templates/admin/dashboard.php:133
+#, php-format
+msgid "Not applicable: %s"
+msgstr ""
+
+#: templates/admin/dashboard.php:137
+msgid "Open the checklist"
+msgstr ""
+
+#: templates/admin/dashboard.php:141
+msgid "Media Library"
+msgstr ""
+
+#. translators: 1: images without alt, 2: total images.
+#: templates/admin/dashboard.php:147
+#, php-format
+msgid "%1$s of %2$s images have no default alt text."
+msgstr ""
+
+#: templates/admin/dashboard.php:154
+msgid "Review image alt text"
+msgstr ""
+
+#: templates/admin/dashboard.php:158
+msgid "Fixes and statement"
+msgstr ""
+
+#. translators: 1: enabled fixes, 2: available fixes.
+#: templates/admin/dashboard.php:164
+#, php-format
+msgid "%1$s of %2$s automatic fixes are enabled."
+msgstr ""
+
+#. translators: %s: post status label, e.g. "Draft".
+#: templates/admin/dashboard.php:178
+#, php-format
+msgid "Accessibility statement page: %s."
+msgstr ""
+
+#: templates/admin/dashboard.php:183
+msgid "No accessibility statement page yet."
+msgstr ""
+
+#: templates/admin/dashboard.php:188
+msgid "Accessibility fixes"
+msgstr ""
+
+#: templates/admin/dashboard.php:189
+msgid "Accessibility statement"
+msgstr ""
+
+#: templates/admin/dashboard.php:194
+#: templates/admin/reports.php:121
+msgid "Most frequent open findings"
+msgstr ""
+
+#: templates/admin/dashboard.php:199
+#: templates/admin/help.php:87
+#: templates/admin/issue-detail.php:47
+#: templates/admin/reports.php:125
+#: templates/admin/scan.php:168
+#: templates/admin/settings.php:120
+msgid "Check"
+msgstr ""
+
+#: templates/admin/dashboard.php:202
+#: templates/admin/reports.php:129
+msgid "Content items"
+msgstr ""
+
+#: templates/admin/dashboard.php:217
+msgid "No open automated findings. That is a good sign, but it is not proof of accessibility: keep going with the manual review checklist."
+msgstr ""
+
+#: templates/admin/diagnostics.php:18
+#: templates/admin/diagnostics.php:20
+msgid "Normal text"
+msgstr ""
+
+#: templates/admin/diagnostics.php:19
+#: templates/admin/diagnostics.php:21
+msgid "Large text"
+msgstr ""
+
+#: templates/admin/diagnostics.php:22
+msgid "User interface components and graphics"
+msgstr ""
+
+#: templates/admin/diagnostics.php:26
+msgid "Contrast Checker"
+msgstr ""
+
+#: templates/admin/diagnostics.php:27
+msgid "Calculates the WCAG contrast ratio between two colours. Everything is computed on this site; no colours are sent anywhere."
+msgstr ""
+
+#: templates/admin/diagnostics.php:33
+msgid "Text colour"
+msgstr ""
+
+#: templates/admin/diagnostics.php:35
+msgid "Pick text colour"
+msgstr ""
+
+#: templates/admin/diagnostics.php:38
+msgid "Background colour"
+msgstr ""
+
+#: templates/admin/diagnostics.php:40
+msgid "Pick background colour"
+msgstr ""
+
+#: templates/admin/diagnostics.php:42
+msgid "Check contrast"
+msgstr ""
+
+#: templates/admin/diagnostics.php:46
+msgid "Normal text sample (16px)"
+msgstr ""
+
+#: templates/admin/diagnostics.php:47
+msgid "Large text sample (24px)"
+msgstr ""
+
+#: templates/admin/diagnostics.php:62
+msgid "WCAG contrast requirements for this colour pair"
+msgstr ""
+
+#: templates/admin/diagnostics.php:66
+msgid "Level"
+msgstr ""
+
+#: templates/admin/diagnostics.php:67
+msgid "Required"
+msgstr ""
+
+#: templates/admin/diagnostics.php:68
+msgid "Criterion"
+msgstr ""
+
+#: templates/admin/diagnostics.php:69
+#: templates/admin/scan.php:139
+msgid "Result"
+msgstr ""
+
+#: templates/admin/diagnostics.php:89
+msgid "Large text means at least 24px, or at least 18.66px (14pt) bold. Ratios are truncated, never rounded up: 4.49:1 fails a 4.5:1 requirement. Colours over images or gradients must be checked at their worst point."
+msgstr ""
+
+#: templates/admin/diagnostics.php:94
+#: templates/admin/settings.php:147
+msgid "Front-end diagnostics"
+msgstr ""
+
+#: templates/admin/diagnostics.php:95
+msgid "Runs checks in your browser on the fully rendered page, including the theme header, menus, widgets, shortcodes and dynamic blocks that content scans cannot see. Results appear in a panel that only you can see; visitors are never affected, and nothing is stored or sent anywhere."
+msgstr ""
+
+#: templates/admin/diagnostics.php:99
+msgid "Front-end diagnostics are turned off for this site."
+msgstr ""
+
+#: templates/admin/diagnostics.php:100
+msgid "Change this in Settings."
+msgstr ""
+
+#: templates/admin/diagnostics.php:103
+msgid "Your user role is not allowed to use front-end diagnostics."
+msgstr ""
+
+#: templates/admin/diagnostics.php:110
+msgid "Diagnostics are on for your account."
+msgstr ""
+
+#: templates/admin/diagnostics.php:111
+msgid "Open the site"
+msgstr ""
+
+#: templates/admin/diagnostics.php:114
+msgid "Turn on diagnostics for my account"
+msgstr ""
+
+#: templates/admin/diagnostics.php:118
+msgid "You can also switch diagnostics on and off from the admin bar (Toolbar) while viewing the site."
+msgstr ""
+
+#: templates/admin/diagnostics.php:121
+msgid "What the front-end checks look at"
+msgstr ""
+
+#: templates/admin/diagnostics.php:127
+msgid "The contrast check reads computed styles and cannot see text over images or gradients, so it is an approximation. Like every automated check, these find only some barriers."
+msgstr ""
+
+#: templates/admin/fixes-form.php:38
+msgid "(on by default)"
+msgstr ""
+
+#: templates/admin/fixes-form.php:42
+msgid "Not available on this site:"
+msgstr ""
+
+#: templates/admin/fixes-form.php:46
+msgid "What exactly changes"
+msgstr ""
+
+#: templates/admin/fixes-form.php:52
+msgid "Fix options"
+msgstr ""
+
+#: templates/admin/fixes-form.php:55
+msgid "Skip link target ID"
+msgstr ""
+
+#: templates/admin/fixes-form.php:58
+msgid "The id of your theme's main content element, without \"#\". Leave empty to use the first <main> element or a common id such as \"content\" or \"main\"."
+msgstr ""
+
+#: templates/admin/fixes-form.php:62
+msgid "Focus outline colour"
+msgstr ""
+
+#: templates/admin/fixes-form.php:65
+msgid "Hex colour such as #4F46E5. It needs at least 3:1 contrast against the backgrounds it appears on (check with the Contrast Checker)."
+msgstr ""
+
+#: templates/admin/fixes-form.php:70
+msgid "Save fixes"
+msgstr ""
+
+#: templates/admin/help.php:17
+msgid "Register custom checks (implement RuleInterface or extend AbstractRule)."
+msgstr ""
+
+#: templates/admin/help.php:18
+msgid "Before a content item is evaluated."
+msgstr ""
+
+#: templates/admin/help.php:19
+msgid "After results are stored for a content item."
+msgstr ""
+
+#: templates/admin/help.php:20
+msgid "For each newly detected issue (not for issues already known)."
+msgstr ""
+
+#: templates/admin/help.php:21
+msgid "After an issue is dismissed."
+msgstr ""
+
+#: templates/admin/help.php:22
+msgid "After an issue is manually reopened."
+msgstr ""
+
+#: templates/admin/help.php:23
+msgid "When a fix is switched on in settings."
+msgstr ""
+
+#: templates/admin/help.php:24
+msgid "When a fix is switched off in settings."
+msgstr ""
+
+#: templates/admin/help.php:25
+msgid "When an enabled fix starts on a front-end request."
+msgstr ""
+
+#: templates/admin/help.php:26
+msgid "Add or remove front-end diagnostic checks (implement new ones with AssistA11yDiagnostics.register() in JavaScript)."
+msgstr ""
+
+#: templates/admin/help.php:27
+msgid "Change the HTML that is scanned for a content item."
+msgstr ""
+
+#: templates/admin/help.php:28
+msgid "Add or change manual review checklist items."
+msgstr ""
+
+#: templates/admin/help.php:29
+msgid "Capability required to manage the plugin (default manage_options)."
+msgstr ""
+
+#: templates/admin/help.php:30
+msgid "Return false to stop the viewport fix from changing the current page."
+msgstr ""
+
+#: templates/admin/help.php:31
+msgid "Phrases that count as an \"opens in a new tab\" warning (add translations for your site)."
+msgstr ""
+
+#: templates/admin/help.php:32
+msgid "Change the pages sampled by the rendered page check (pages on other sites are ignored)."
+msgstr ""
+
+#: templates/admin/help.php:37
+msgid "What this plugin does, and what it does not"
+msgstr ""
+
+#: templates/admin/help.php:38
+msgid "Assist Accessibility is a testing and remediation toolkit. It checks your content against WCAG 2.2-referenced rules, helps you review images, guides the manual testing that no tool can do for you, offers optional fixes for common theme problems, and helps you write an honest accessibility statement."
+msgstr ""
+
+#: templates/admin/help.php:39
+msgid "It is not an overlay and it does not make a site compliant. No plugin can: automated checks detect only a portion of accessibility barriers, and conformance can only be established by a complete evaluation that includes manual testing."
+msgstr ""
+
+#: templates/admin/help.php:43
+msgid "Severity levels"
+msgstr ""
+
+#: templates/admin/help.php:46
+msgid "A definite failure of the referenced success criterion that the check can detect reliably, such as an image with no alt attribute."
+msgstr ""
+
+#: templates/admin/help.php:48
+msgid "Probably a problem, but context can make it acceptable. Review each one."
+msgstr ""
+
+#: templates/admin/help.php:50
+msgid "Worth a look; often not a failure on its own (for example a skipped heading level)."
+msgstr ""
+
+#: templates/admin/help.php:52
+msgid "The check found something only a person can judge. Custom checks from other plugins may use this level."
+msgstr ""
+
+#: templates/admin/help.php:57
+msgid "Issue statuses and dismissals"
+msgstr ""
+
+#: templates/admin/help.php:60
+msgid "Detected by the latest scan of that content."
+msgstr ""
+
+#: templates/admin/help.php:62
+msgid "Not found by a later scan. This means the automated check passes now, not that a person verified the result."
+msgstr ""
+
+#: templates/admin/help.php:65
+msgid "A person reviewed the finding and recorded a decision. Dismissals are tied to the element they were made on, so they survive most unrelated edits (reordering identical elements can move them). Reasons:"
+msgstr ""
+
+#: templates/admin/help.php:76
+msgid "What is scanned"
+msgstr ""
+
+#: templates/admin/help.php:77
+msgid "Content scans read the saved content of the selected content types, with block markup rendered to HTML. They run on publish or save, on a schedule, from the Scan screen, from the Posts and Pages lists, and from the editor."
+msgstr ""
+
+#: templates/admin/help.php:78
+msgid "Not included: theme templates, headers and footers, menus, widgets, shortcodes, dynamic (server-rendered) blocks, page-level features such as the page title and language, and anything added by JavaScript. Use the rendered page check (on the Scan screen) to check a sample of complete pages as visitors receive them, or switch on front-end diagnostics to check any page in your own browser."
+msgstr ""
+
+#: templates/admin/help.php:79
+msgid "All checks run on your own server and in your own browser. Content is never sent to an external service."
+msgstr ""
+
+#: templates/admin/help.php:83
+#: templates/admin/settings.php:112
+msgid "Checks"
+msgstr ""
+
+#: templates/admin/help.php:90
+msgid "Limits of the automated check"
+msgstr ""
+
+#: templates/admin/help.php:108
+msgid "Each fix is off unless you enable it, except a few invisible \"Safe\" fixes that only add missing information. Fixes change what visitors receive but not your stored content, so the scanner keeps reporting the underlying problem until the source is fixed."
+msgstr ""
+
+#: templates/admin/help.php:121
+msgid "Diagnostics, manual review and the statement"
+msgstr ""
+
+#: templates/admin/help.php:122
+msgid "Front-end diagnostics check the rendered page in your browser and show results in a panel only you can see. The contrast part reads computed styles and cannot evaluate text over images or gradients."
+msgstr ""
+
+#: templates/admin/help.php:123
+msgid "The Manual Review checklist covers what needs a person: keyboard use, focus visibility, zoom and reflow, screen reader output, media alternatives, forms and error handling, and the WCAG 2.2 additions such as target size, dragging and accessible authentication."
+msgstr ""
+
+#: templates/admin/help.php:124
+msgid "The statement generator writes a statement from what you enter. It never claims conformance on your behalf; if you select \"Fully conformant\", that is your claim."
+msgstr ""
+
+#: templates/admin/help.php:128
+msgid "Developer hooks"
+msgstr ""
+
+#: templates/admin/help.php:132
+msgid "Hook"
+msgstr ""
+
+#: templates/admin/help.php:133
+#: templates/admin/scan.php:219
+msgid "Type"
+msgstr ""
+
+#: templates/admin/help.php:134
+msgid "Arguments"
+msgstr ""
+
+#: templates/admin/help.php:135
+msgid "Purpose"
+msgstr ""
+
+#: templates/admin/help.php:142
+msgid "Action"
+msgstr ""
+
+#: templates/admin/help.php:149
+msgid "REST API (namespace assist-accessibility/v1): GET posts/{id}/issues, POST posts/{id}/scan, POST issues/{id}/dismiss, POST issues/{id}/reopen, GET scan-status. Content routes require permission to edit that content."
+msgstr ""
+
+#: templates/admin/help.php:153
+msgid "Privacy and data"
+msgstr ""
+
+#: templates/admin/help.php:154
+msgid "The plugin makes no external requests, loads nothing from a CDN, and collects no telemetry. It stores scan results and manual review answers in two database tables of its own, settings in one option, a scan summary per content item in post meta, and each user's diagnostics switch in user meta. Dismissals record which user made them."
+msgstr ""
+
+#: templates/admin/help.php:155
+msgid "Deactivating keeps all data. Deleting the plugin removes it only if \"Delete data on uninstall\" is enabled in Settings > Advanced."
+msgstr ""
+
+#: templates/admin/issue-detail.php:38
+#: templates/admin/reports.php:164
+msgid "Edit"
+msgstr ""
+
+#: templates/admin/issue-detail.php:40
+msgid "View"
+msgstr ""
+
+#: templates/admin/issue-detail.php:49
+msgid "WCAG 2.2 reference"
+msgstr ""
+
+#. translators: 1: success criterion number, 2: level.
+#: templates/admin/issue-detail.php:53
+#, php-format
+msgid "Success criterion %1$s (level %2$s)"
+msgstr ""
+
+#: templates/admin/issue-detail.php:56
+msgid "Understanding this criterion (W3C)"
+msgstr ""
+
+#. translators: %s: element descriptor like <img.hero>.
+#: templates/admin/issue-detail.php:72
+#, php-format
+msgid "Location hint: %s"
+msgstr ""
+
+#: templates/admin/issue-detail.php:78
+msgid "First detected"
+msgstr ""
+
+#: templates/admin/issue-detail.php:83
+msgid "No longer detected since"
+msgstr ""
+
+#. translators: 1: user name, 2: date.
+#: templates/admin/issue-detail.php:93
+#, php-format
+msgid "by %1$s on %2$s"
+msgstr ""
+
+#: templates/admin/issue-detail.php:93
+#: templates/admin/manual-review.php:92
+msgid "unknown user"
+msgstr ""
+
+#: templates/admin/issue-detail.php:106
+msgid "What this means and how to fix it"
+msgstr ""
+
+#: templates/admin/issue-detail.php:108
+#: assets/js/editor-sidebar.js:96
+msgid "How to fix"
+msgstr ""
+
+#: templates/admin/issue-detail.php:110
+msgid "Limits of this automated check"
+msgstr ""
+
+#: templates/admin/issue-detail.php:116
+msgid "Review decision"
+msgstr ""
+
+#: templates/admin/issue-detail.php:123
+msgid "Why are you dismissing this issue?"
+msgstr ""
+
+#: templates/admin/issue-detail.php:133
+msgid "Dismissed issues stay dismissed on later scans, except \"Remediated\", which reopens automatically if the problem is detected again."
+msgstr ""
+
+#: templates/admin/issue-detail.php:135
+msgid "Note (optional)"
+msgstr ""
+
+#: templates/admin/issue-detail.php:138
+msgid "Dismiss issue"
+msgstr ""
+
+#: templates/admin/issue-detail.php:145
+msgid "Reopening puts this issue back on the open list. A later scan resolves it again if the problem is no longer detected."
+msgstr ""
+
+#: templates/admin/issue-detail.php:146
+msgid "Reopen issue"
+msgstr ""
+
+#: templates/admin/manual-review.php:17
+msgid "Not reviewed"
+msgstr ""
+
+#: templates/admin/manual-review.php:19
+#: templates/admin/reports.php:86
+msgid "Needs attention"
+msgstr ""
+
+#: templates/admin/manual-review.php:24
+msgid "Many accessibility requirements can only be checked by a person: using a keyboard, zooming, listening with a screen reader, watching media. Record the result of each check here; the progress feeds the Dashboard and Reports."
+msgstr ""
+
+#. translators: 1: reviewed, 2: total, 3: pass, 4: needs attention, 5: not applicable.
+#: templates/admin/manual-review.php:30
+#, php-format
+msgid "Progress: %1$s of %2$s reviewed (pass %3$s, needs attention %4$s, not applicable %5$s)."
+msgstr ""
+
+#. translators: 1: success criterion, 2: level.
+#: templates/admin/manual-review.php:68
+#, php-format
+msgid "WCAG %1$s (%2$s)"
+msgstr ""
+
+#: templates/admin/manual-review.php:82
+msgid "Notes"
+msgstr ""
+
+#. translators: 1: user, 2: date.
+#: templates/admin/manual-review.php:91
+#, php-format
+msgid "Last updated by %1$s on %2$s"
+msgstr ""
+
+#: templates/admin/manual-review.php:104
+msgid "Save manual review"
+msgstr ""
+
+#: templates/admin/reports.php:20
+msgid "A summary of automated findings and manual review progress, for tracking work and sharing with your team. It is not a conformance report: automated checks detect only some barriers."
+msgstr ""
+
+#: templates/admin/reports.php:23
+msgid "Export"
+msgstr ""
+
+#: templates/admin/reports.php:29
+msgid "Download issues (CSV)"
+msgstr ""
+
+#: templates/admin/reports.php:35
+msgid "Download per-content summary (CSV)"
+msgstr ""
+
+#: templates/admin/reports.php:41
+msgid "The issues export includes open, dismissed and fixed issues."
+msgstr ""
+
+#: templates/admin/reports.php:43
+msgid "The issues export includes open and dismissed issues."
+msgstr ""
+
+#: templates/admin/reports.php:45
+msgid "The issues export includes open and fixed issues."
+msgstr ""
+
+#: templates/admin/reports.php:47
+msgid "The issues export includes open issues only."
+msgstr ""
+
+#: templates/admin/reports.php:50
+msgid "Change in Settings"
+msgstr ""
+
+#: templates/admin/reports.php:56
+msgid "Automated findings"
+msgstr ""
+
+#: templates/admin/reports.php:59
+msgid "Open errors"
+msgstr ""
+
+#: templates/admin/reports.php:60
+msgid "Open warnings"
+msgstr ""
+
+#: templates/admin/reports.php:61
+msgid "Open notices"
+msgstr ""
+
+#: templates/admin/reports.php:62
+msgid "Open manual review items"
+msgstr ""
+
+#: templates/admin/reports.php:63
+msgid "Dismissed after review"
+msgstr ""
+
+#: templates/admin/reports.php:65
+msgid "Content items scanned"
+msgstr ""
+
+#. translators: 1: number of scanned content items, 2: number of content items in scope.
+#: templates/admin/reports.php:68
+#, php-format
+msgctxt "scanned content items"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#: templates/admin/reports.php:76
+msgid "Manual review and media"
+msgstr ""
+
+#: templates/admin/reports.php:79
+msgid "Checklist items reviewed"
+msgstr ""
+
+#. translators: 1: number of reviewed checklist items, 2: total checklist items.
+#: templates/admin/reports.php:82
+#, php-format
+msgctxt "reviewed checklist items"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#: templates/admin/reports.php:88
+msgid "Images without default alt text"
+msgstr ""
+
+#. translators: 1: number of images without alt text, 2: total images.
+#: templates/admin/reports.php:91
+#, php-format
+msgctxt "images without alt text"
+msgid "%1$s of %2$s"
+msgstr ""
+
+#: templates/admin/reports.php:99
+msgid "Open findings by content type"
+msgstr ""
+
+#: templates/admin/reports.php:105
+msgid "Content items affected"
+msgstr ""
+
+#: templates/admin/reports.php:118
+#: templates/admin/reports.php:144
+msgid "No open automated findings."
+msgstr ""
+
+#: templates/admin/reports.php:147
+msgid "Content with open findings"
+msgstr ""
+
+#: templates/admin/reports.php:177
+msgid "Content results pages"
+msgstr ""
+
+#: templates/admin/reports.php:186
+msgid "&laquo; Previous"
+msgstr ""
+
+#: templates/admin/reports.php:187
+msgid "Next &raquo;"
+msgstr ""
+
+#: templates/admin/reports.php:195
+msgid "No content has open automated findings."
+msgstr ""
+
+#. translators: 1: content type names, 2: post statuses.
+#: templates/admin/scan.php:28
+#, php-format
+msgid "Scans every item of these content types: %1$s (statuses: %2$s). Change the scope in Settings."
+msgstr ""
+
+#: templates/admin/scan.php:34
+msgid "No content types are selected for scanning. Choose them in Settings > General."
+msgstr ""
+
+#. translators: %s: batch size.
+#: templates/admin/scan.php:43
+#, php-format
+msgid "Items are scanned in batches of %s so large sites never time out. You can cancel at any time; results for scanned items are kept."
+msgstr ""
+
+#: templates/admin/scan.php:51
+msgid "Start full-site scan"
+msgstr ""
+
+#: templates/admin/scan.php:52
+msgid "Resume scan"
+msgstr ""
+
+#: templates/admin/scan.php:53
+msgid "Cancel scan"
+msgstr ""
+
+#: templates/admin/scan.php:54
+msgid "Continue in background"
+msgstr ""
+
+#: templates/admin/scan.php:58
+msgid "Scan progress"
+msgstr ""
+
+#: templates/admin/scan.php:65
+msgid "JavaScript is needed to run the scan from this page. Without it, start the scan in the background:"
+msgstr ""
+
+#: templates/admin/scan.php:70
+msgid "Run the full-site scan in the background (WP-Cron)"
+msgstr ""
+
+#: templates/admin/scan.php:75
+msgid "Last completed run"
+msgstr ""
+
+#: templates/admin/scan.php:79
+msgid "Run"
+msgstr ""
+
+#: templates/admin/scan.php:80
+msgid "(cancelled)"
+msgstr ""
+
+#: templates/admin/scan.php:81
+msgid "Finished"
+msgstr ""
+
+#: templates/admin/scan.php:83
+msgid "Items scanned"
+msgstr ""
+
+#: templates/admin/scan.php:85
+msgid "New or reopened issues"
+msgstr ""
+
+#: templates/admin/scan.php:87
+msgid "Issues no longer detected"
+msgstr ""
+
+#: templates/admin/scan.php:89
+msgid "Items that could not be scanned"
+msgstr ""
+
+#: templates/admin/scan.php:93
+msgid "No full-site scan has finished yet."
+msgstr ""
+
+#: templates/admin/scan.php:96
+msgid "Items with scan errors"
+msgstr ""
+
+#. translators: 1: post ID, 2: error message.
+#: templates/admin/scan.php:102
+#, php-format
+msgid "ID %1$d: %2$s"
+msgstr ""
+
+#: templates/admin/scan.php:111
+msgid "Rendered page check"
+msgstr ""
+
+#: templates/admin/scan.php:112
+msgid "Content scans read what is stored in the editor. This check downloads a few pages the way a visitor receives them (theme templates, menus, widgets, shortcodes and dynamic blocks included) and checks the complete markup, including the page title, language, zoom and main landmark."
+msgstr ""
+
+#: templates/admin/scan.php:113
+msgid "Up to 8 pages from this site only: the home page, the latest item of each content type selected for scanning, one archive, search results and the \"page not found\" page. Pages are fetched as a logged-out visitor, so private content is never included, and page caching can affect what is checked. It runs only when you start it and may take up to a minute. Results are kept separately from content issues."
+msgstr ""
+
+#: templates/admin/scan.php:117
+msgid "Check rendered pages"
+msgstr ""
+
+#. translators: 1: date and time, 2: pages checked, 3: pages in the sample, 4: seconds.
+#: templates/admin/scan.php:126
+#, php-format
+msgid "Last check: %1$s. %2$d of %3$d pages checked in %4$s seconds."
+msgstr ""
+
+#: templates/admin/scan.php:136
+msgid "Pages checked"
+msgstr ""
+
+#: templates/admin/scan.php:138
+msgid "Page"
+msgstr ""
+
+#: templates/admin/scan.php:140
+msgid "Findings"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: templates/admin/scan.php:152
+#, php-format
+msgid "Checked (HTTP %d)"
+msgstr ""
+
+#: templates/admin/scan.php:161
+msgid "Findings on rendered pages"
+msgstr ""
+
+#: templates/admin/scan.php:163
+msgid "No automated findings on the checked pages. Automated checks find only some barriers; test the pages with a keyboard and a screen reader too."
+msgstr ""
+
+#: templates/admin/scan.php:166
+msgid "Findings, site-wide first (site-wide: also on the \"page not found\" page or on several different items, so it comes from the theme or a plugin)"
+msgstr ""
+
+#: templates/admin/scan.php:170
+msgid "Where"
+msgstr ""
+
+#: templates/admin/scan.php:171
+msgid "Example"
+msgstr ""
+
+#. translators: %d: number of pages.
+#: templates/admin/scan.php:187
+#, php-format
+msgid "Site-wide (%d page)"
+msgid_plural "Site-wide (%d pages)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/admin/scan.php:205
+msgid "Only the first 300 findings are shown."
+msgstr ""
+
+#: templates/admin/scan.php:212
+msgid "Scan a single item"
+msgstr ""
+
+#: templates/admin/scan.php:213
+msgid "Recently modified content in scope. Any item can also be scanned from its row in the Posts/Pages list or from the editor."
+msgstr ""
+
+#: templates/admin/scan.php:218
+msgid "Title"
+msgstr ""
+
+#: templates/admin/scan.php:220
+msgid "Last scan"
+msgstr ""
+
+#: templates/admin/scan.php:222
+msgid "Actions"
+msgstr ""
+
+#: templates/admin/scan.php:260
+msgid "No content found in the scan scope."
+msgstr ""
+
+#: templates/admin/settings.php:51
+msgid "Settings sections"
+msgstr ""
+
+#: templates/admin/settings.php:62
+msgid "Preview the statement and create a page"
+msgstr ""
+
+#: templates/admin/settings.php:71
+msgid "Automatic scanning"
+msgstr ""
+
+#: templates/admin/settings.php:71
+msgid "Run scans automatically on publish/save and on the schedule. Manual scans and stored results are always available."
+msgstr ""
+
+#: templates/admin/settings.php:73
+#: templates/admin/settings.php:76
+msgid "Content types to scan"
+msgstr ""
+
+#: templates/admin/settings.php:83
+msgid "Issue list"
+msgstr ""
+
+#: templates/admin/settings.php:83
+msgid "Show only open issues by default (dismissed and fixed issues stay one click away)."
+msgstr ""
+
+#: templates/admin/settings.php:88
+msgid "Scan on publish"
+msgstr ""
+
+#: templates/admin/settings.php:88
+msgid "Scan content when it is published and whenever published content is updated."
+msgstr ""
+
+#: templates/admin/settings.php:89
+msgid "Scan on every save"
+msgstr ""
+
+#: templates/admin/settings.php:89
+msgid "Also scan drafts and pending content each time it is saved."
+msgstr ""
+
+#: templates/admin/settings.php:94
+msgid "Off"
+msgstr ""
+
+#: templates/admin/settings.php:95
+msgid "Daily"
+msgstr ""
+
+#: templates/admin/settings.php:96
+msgid "Weekly"
+msgstr ""
+
+#: templates/admin/settings.php:97
+msgid "Every 30 days"
+msgstr ""
+
+#: templates/admin/settings.php:99
+msgid "Runs through WP-Cron in small batches, so it depends on site traffic or a real cron job."
+msgstr ""
+
+#: templates/admin/settings.php:102
+msgid "Full-site scan scope"
+msgstr ""
+
+#: templates/admin/settings.php:102
+msgid "Include drafts, pending and scheduled content in full-site scans (published and private content is always included)."
+msgstr ""
+
+#: templates/admin/settings.php:104
+msgid "Batch size"
+msgstr ""
+
+#: templates/admin/settings.php:107
+msgid "Items scanned per request during a full-site scan (1-50). Lower it on slow hosting."
+msgstr ""
+
+#: templates/admin/settings.php:113
+msgid "Turn off checks that do not fit your site. Existing results of a disabled check stay as they are until the content is scanned again."
+msgstr ""
+
+#: templates/admin/settings.php:119
+msgid "Enabled"
+msgstr ""
+
+#: templates/admin/settings.php:147
+msgid "Allow permitted users to switch on the diagnostics panel for themselves: a temporary checking tool that only they see and that switches itself off after 8 hours. Visitors never see it."
+msgstr ""
+
+#: templates/admin/settings.php:149
+#: templates/admin/settings.php:152
+msgid "Roles that may use diagnostics"
+msgstr ""
+
+#: templates/admin/settings.php:157
+msgid "Users who can manage this plugin always have access."
+msgstr ""
+
+#: templates/admin/settings.php:165
+msgid "Keep fixed issues for"
+msgstr ""
+
+#: templates/admin/settings.php:168
+msgid "days"
+msgstr ""
+
+#: templates/admin/settings.php:169
+msgid "Issues no longer detected are deleted after this many days; 0 keeps them forever. Open and dismissed issues are never deleted automatically, so review decisions are kept."
+msgstr ""
+
+#: templates/admin/settings.php:172
+msgid "Issues CSV export"
+msgstr ""
+
+#: templates/admin/settings.php:172
+msgid "Include dismissed issues (with reason and note)."
+msgstr ""
+
+#: templates/admin/settings.php:173
+msgid "Issues CSV export: fixed issues"
+msgstr ""
+
+#: templates/admin/settings.php:173
+msgid "Include issues that are no longer detected."
+msgstr ""
+
+#: templates/admin/settings.php:178
+msgid "Debug logging"
+msgstr ""
+
+#: templates/admin/settings.php:178
+msgid "Write scan errors to the PHP error log. Only works when WP_DEBUG_LOG is enabled."
+msgstr ""
+
+#: templates/admin/settings.php:179
+msgid "Delete data on uninstall"
+msgstr ""
+
+#: templates/admin/settings.php:179
+msgid "When the plugin is deleted, remove all scan results, manual review answers and settings. Leave unchecked to keep them for a reinstall."
+msgstr ""
+
+#: templates/admin/settings.php:188
+msgid "Reset data"
+msgstr ""
+
+#: templates/admin/settings.php:189
+msgid "These actions cannot be undone."
+msgstr ""
+
+#: templates/admin/settings.php:192
+msgid "Delete all scan results"
+msgstr ""
+
+#: templates/admin/settings.php:192
+msgid "Removes every issue, including dismissals and their notes."
+msgstr ""
+
+#: templates/admin/settings.php:193
+msgid "Delete manual review answers"
+msgstr ""
+
+#: templates/admin/settings.php:193
+msgid "Resets every checklist item to \"not reviewed\"."
+msgstr ""
+
+#: templates/admin/settings.php:194
+msgid "Restore default settings"
+msgstr ""
+
+#: templates/admin/settings.php:194
+msgid "Resets all settings, including fixes and statement details."
+msgstr ""
+
+#: templates/admin/settings.php:207
+msgid "I understand this cannot be undone"
+msgstr ""
+
+#: templates/admin/statement-form.php:29
+msgid "Organisation name"
+msgstr ""
+
+#: templates/admin/statement-form.php:31
+msgid "Leave empty to use the site title."
+msgstr ""
+
+#: templates/admin/statement-form.php:34
+msgid "Website address"
+msgstr ""
+
+#: templates/admin/statement-form.php:36
+msgid "Leave empty to use this site's address."
+msgstr ""
+
+#: templates/admin/statement-form.php:39
+msgid "Contact email"
+msgstr ""
+
+#: templates/admin/statement-form.php:43
+msgid "Contact phone"
+msgstr ""
+
+#: templates/admin/statement-form.php:47
+msgid "Other ways to contact you"
+msgstr ""
+
+#: templates/admin/statement-form.php:49
+msgid "For example a postal address, a contact form page or a text relay service."
+msgstr ""
+
+#: templates/admin/statement-form.php:52
+msgid "Standard"
+msgstr ""
+
+#: templates/admin/statement-form.php:60
+msgid "Target level"
+msgstr ""
+
+#: templates/admin/statement-form.php:74
+msgid "Choose \"Fully conformant\" only if a complete evaluation, including manual testing, found no failures. Automated scans alone cannot establish conformance. This plugin does not verify the claim."
+msgstr ""
+
+#: templates/admin/statement-form.php:76
+msgid "You have selected \"Fully conformant\". Make sure a complete evaluation supports this before publishing the statement."
+msgstr ""
+
+#: templates/admin/statement-form.php:81
+#: templates/admin/statement-form.php:83
+msgid "How accessibility was assessed"
+msgstr ""
+
+#: templates/admin/statement-form.php:92
+msgid "One per line: what does not work yet, why, and any alternative. Being specific builds trust."
+msgstr ""
+
+#: templates/admin/statement-form.php:95
+msgid "Response time"
+msgstr ""
+
+#: templates/admin/statement-form.php:97
+msgid "For example \"within 5 business days\"."
+msgstr ""
+
+#: templates/admin/statement-form.php:100
+msgid "Statement date"
+msgstr ""
+
+#: templates/admin/statement-form.php:109
+msgid "Save statement settings"
+msgstr ""
+
+#: assets/js/classic-editor-metabox.js:49
+#: assets/js/editor-sidebar.js:184
+msgid "Scan complete. No automated issues found."
+msgstr ""
+
+#. translators: 1: number of errors, 2: number of other findings.
+#: assets/js/classic-editor-metabox.js:53
+#, js-format
+msgid "Scan complete: %1$s, %2$s."
+msgstr ""
+
+#. translators: %d: number of errors.
+#: assets/js/classic-editor-metabox.js:55
+#: assets/js/editor-sidebar.js:51
+#, js-format
+msgid "%d error"
+msgid_plural "%d errors"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of warnings, notices and review items.
+#: assets/js/classic-editor-metabox.js:57
+#, js-format
+msgid "%d other finding"
+msgid_plural "%d other findings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/classic-editor-metabox.js:70
+#: assets/js/editor-sidebar.js:227
+msgid "Scanning…"
+msgstr ""
+
+#: assets/js/classic-editor-metabox.js:83
+msgid "The scan failed. Please try again."
+msgstr ""
+
+#. translators: %d: number of warnings.
+#: assets/js/editor-sidebar.js:55
+#, js-format
+msgid "%d warning"
+msgid_plural "%d warnings"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of notices.
+#: assets/js/editor-sidebar.js:59
+#, js-format
+msgid "%d notice"
+msgid_plural "%d notices"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items to review manually.
+#: assets/js/editor-sidebar.js:63
+#, js-format
+msgid "%d to review"
+msgid_plural "%d to review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/editor-sidebar.js:98
+msgid "WCAG guidance"
+msgstr ""
+
+#: assets/js/editor-sidebar.js:104
+msgid "Dismiss as"
+msgstr ""
+
+#: assets/js/editor-sidebar.js:112
+msgid "Confirm dismissal"
+msgstr ""
+
+#: assets/js/editor-sidebar.js:115
+msgid "Cancel"
+msgstr ""
+
+#: assets/js/editor-sidebar.js:149
+msgid "The request failed."
+msgstr ""
+
+#. translators: %s: counts such as "2 errors, 1 warning".
+#: assets/js/editor-sidebar.js:183
+#, js-format
+msgid "Scan complete. Open issues: %s."
+msgstr ""
+
+#: assets/js/editor-sidebar.js:207
+msgid "Loading…"
+msgstr ""
+
+#: assets/js/editor-sidebar.js:229
+msgid "You have unsaved changes. Scans check the last saved version, so save first."
+msgstr ""
+
+#: assets/js/editor-sidebar.js:230
+msgid "Scans check the last saved version of this content."
+msgstr ""
+
+#: assets/js/editor-sidebar.js:235
+msgid "Automated checks find only some accessibility barriers. Review the results, and test with a keyboard and a screen reader."
+msgstr ""

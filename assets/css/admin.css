@@ -1,0 +1,535 @@
+/**
+ * Assist Accessibility - admin screens.
+ *
+ * Palette (all text pairs verified with the plugin's own contrast checker):
+ *   indigo #4F46E5 / violet #7C3AED  - white text 6.28:1 / 5.69:1
+ *   deep indigo #3730A3 on white     - 9.93:1
+ *   green #10B981 fails as text (2.53:1), so it is decoration only;
+ *   pass/success text uses #047857 (5.48:1).
+ */
+
+.assist-a11y-wrap {
+	--assist-a11y-indigo: #4f46e5;
+	--assist-a11y-violet: #7c3aed;
+	--assist-a11y-indigo-dark: #3730a3;
+	--assist-a11y-green: #10b981;
+	--assist-a11y-green-text: #047857;
+	--assist-a11y-error: #b32d2e;
+	--assist-a11y-warning: #8a5a00;
+	--assist-a11y-muted: #50575e;
+	--assist-a11y-border: #dcdcde;
+	max-width: 1280px;
+}
+
+.assist-a11y-wrap h2 {
+	margin-top: 1.5em;
+}
+
+.assist-a11y-wrap :focus-visible {
+	outline: 2px solid var(--assist-a11y-indigo);
+	outline-offset: 2px;
+}
+
+.assist-a11y-note {
+	background: #f5f3ff;
+	border-left: 4px solid var(--assist-a11y-violet);
+	color: #1d2327;
+	margin: 1em 0;
+	max-width: 70em;
+	padding: 10px 14px;
+}
+
+.assist-a11y-muted {
+	color: var(--assist-a11y-muted);
+}
+
+.assist-a11y-filter-note {
+	font-weight: 600;
+}
+
+/* ---------- Summary cards ---------- */
+
+.assist-a11y-cards {
+	display: grid;
+	gap: 12px;
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+	list-style: none;
+	margin: 12px 0 20px;
+	padding: 0;
+}
+
+.assist-a11y-card {
+	margin: 0;
+}
+
+.assist-a11y-card a {
+	background: #fff;
+	border: 1px solid var(--assist-a11y-border);
+	border-radius: 6px;
+	border-top: 4px solid var(--assist-a11y-indigo);
+	color: #1d2327;
+	display: block;
+	padding: 12px 14px;
+	text-decoration: none;
+}
+
+.assist-a11y-card a:hover {
+	border-color: var(--assist-a11y-indigo);
+}
+
+.assist-a11y-card--error a {
+	border-top-color: var(--assist-a11y-error);
+}
+
+.assist-a11y-card--warning a {
+	border-top-color: #dba617;
+}
+
+.assist-a11y-card--notice a {
+	border-top-color: var(--assist-a11y-violet);
+}
+
+.assist-a11y-card--resolved a {
+	border-top-color: var(--assist-a11y-green); /* Decoration only; the label carries the meaning. */
+}
+
+.assist-a11y-card--dismissed a {
+	border-top-color: #8c8f94;
+}
+
+.assist-a11y-card__value {
+	display: block;
+	font-size: 28px;
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+.assist-a11y-card__label {
+	display: block;
+	margin-top: 4px;
+}
+
+/* ---------- Panels and layout ---------- */
+
+.assist-a11y-grid {
+	display: grid;
+	gap: 16px;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.assist-a11y-panel {
+	background: #fff;
+	border: 1px solid var(--assist-a11y-border);
+	border-radius: 6px;
+	margin: 16px 0;
+	padding: 4px 18px 14px;
+}
+
+.assist-a11y-grid .assist-a11y-panel {
+	margin: 0;
+}
+
+.assist-a11y-panel h2 {
+	margin-top: 0.8em;
+}
+
+.assist-a11y-inline-stats {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 18px;
+	list-style: none;
+	margin: 0 0 1em;
+	padding: 0;
+}
+
+.assist-a11y-dl {
+	display: grid;
+	gap: 6px 16px;
+	grid-template-columns: minmax(140px, max-content) 1fr;
+	margin: 0 0 1em;
+}
+
+.assist-a11y-dl dt {
+	font-weight: 600;
+}
+
+.assist-a11y-dl dd {
+	margin: 0;
+}
+
+/* ---------- Badges (text label always present) ---------- */
+
+.assist-a11y-badge {
+	background: #f0f0f1;
+	border: 1px solid currentColor;
+	border-radius: 3px;
+	display: inline-block;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.6;
+	padding: 0 6px;
+	white-space: nowrap;
+}
+
+.assist-a11y-badge--error {
+	background: #fcf0f1;
+	color: var(--assist-a11y-error);
+}
+
+.assist-a11y-badge--warning {
+	background: #fcf9e8;
+	color: var(--assist-a11y-warning);
+}
+
+.assist-a11y-badge--notice {
+	background: #f5f3ff;
+	color: var(--assist-a11y-indigo-dark);
+}
+
+.assist-a11y-badge--manual_review {
+	background: #f6f7f7;
+	color: #1d2327;
+}
+
+.assist-a11y-risk {
+	border: 1px solid currentColor;
+	border-radius: 3px;
+	display: inline-block;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.6;
+	margin-left: 6px;
+	padding: 0 6px;
+}
+
+.assist-a11y-risk--safe {
+	background: #ecfdf5;
+	color: var(--assist-a11y-green-text);
+}
+
+.assist-a11y-risk--caution {
+	background: #fcf9e8;
+	color: var(--assist-a11y-warning);
+}
+
+.assist-a11y-risk--advanced {
+	background: #fcf0f1;
+	color: var(--assist-a11y-error);
+}
+
+.assist-a11y-legend {
+	list-style: none;
+	margin: 1em 0;
+	padding: 0;
+}
+
+.assist-a11y-legend li {
+	margin-bottom: 6px;
+}
+
+.assist-a11y-legend .assist-a11y-risk {
+	margin: 0 6px 0 0;
+}
+
+.assist-a11y-result {
+	font-weight: 600;
+}
+
+.assist-a11y-result--pass {
+	color: var(--assist-a11y-green-text);
+}
+
+.assist-a11y-result--pass::before {
+	content: "\2713\00a0"; /* Check mark; the word "Pass" follows. */
+}
+
+.assist-a11y-result--fail {
+	color: var(--assist-a11y-error);
+}
+
+.assist-a11y-result--fail::before {
+	content: "\2717\00a0"; /* Cross; the word "Fail" follows. */
+}
+
+/* ---------- Code and tables ---------- */
+
+.assist-a11y-snippet,
+.assist-a11y-code code {
+	font-size: 12px;
+	overflow-wrap: anywhere;
+	white-space: pre-wrap;
+}
+
+.assist-a11y-code {
+	background: #f6f7f7;
+	border: 1px solid var(--assist-a11y-border);
+	margin: 0 0 6px;
+	max-height: 260px;
+	overflow: auto;
+	padding: 8px 10px;
+}
+
+.assist-a11y-table {
+	margin: 8px 0 16px;
+}
+
+.assist-a11y-table caption {
+	font-size: 14px;
+	font-weight: 600;
+	padding: 8px 0;
+	text-align: left;
+}
+
+.assist-a11y-table th[scope="row"] {
+	font-weight: 400;
+}
+
+.assist-a11y-table .num {
+	text-align: right;
+}
+
+.assist-a11y-rules td:first-child {
+	width: 5em;
+}
+
+.assist-a11y-rules p {
+	margin: 2px 0 0;
+}
+
+.assist-a11y-findings {
+	margin: 0;
+}
+
+.assist-a11y-findings li {
+	margin-bottom: 4px;
+}
+
+/* ---------- Scan screen ---------- */
+
+.assist-a11y-scan-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 12px 0;
+}
+
+.assist-a11y-progress {
+	margin: 12px 0;
+	max-width: 640px;
+}
+
+.assist-a11y-progress progress {
+	accent-color: var(--assist-a11y-indigo);
+	display: block;
+	height: 18px;
+	margin: 6px 0;
+	width: 100%;
+}
+
+.assist-a11y-inline-form {
+	margin: 8px 0;
+}
+
+/* ---------- Fixes form ---------- */
+
+.assist-a11y-fix {
+	background: #fff;
+	border: 1px solid var(--assist-a11y-border);
+	border-radius: 6px;
+	margin: 12px 0;
+	max-width: 70em;
+	padding: 4px 16px 10px;
+}
+
+.assist-a11y-fix__toggle {
+	align-items: center;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	font-size: 14px;
+}
+
+.assist-a11y-fix details {
+	margin-top: 6px;
+}
+
+.assist-a11y-fix summary {
+	color: var(--assist-a11y-indigo-dark);
+	cursor: pointer;
+}
+
+/* ---------- Manual review ---------- */
+
+.assist-a11y-review__item {
+	border-top: 1px solid var(--assist-a11y-border);
+	margin: 0;
+	padding: 12px 0;
+}
+
+.assist-a11y-review__item:first-of-type {
+	border-top: 0;
+}
+
+.assist-a11y-review__item legend {
+	font-size: 14px;
+	padding: 0;
+}
+
+.assist-a11y-review__options {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 18px;
+	margin: 6px 0;
+}
+
+/* ---------- Contrast checker ---------- */
+
+.assist-a11y-contrast__inputs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 24px;
+	align-items: flex-end;
+}
+
+.assist-a11y-contrast__inputs input[type="text"] {
+	width: 8em;
+}
+
+.assist-a11y-contrast__inputs input[type="color"] {
+	height: 30px;
+	vertical-align: middle;
+	width: 44px;
+}
+
+.assist-a11y-contrast__preview {
+	border: 1px solid var(--assist-a11y-border);
+	border-radius: 6px;
+	margin: 8px 0;
+	max-width: 640px;
+	padding: 12px 16px;
+}
+
+.assist-a11y-contrast__sample-normal {
+	font-size: 16px;
+	margin: 0 0 6px;
+}
+
+.assist-a11y-contrast__sample-large {
+	font-size: 24px;
+	margin: 0;
+}
+
+.assist-a11y-contrast__ratio {
+	font-size: 18px;
+	font-weight: 600;
+}
+
+.assist-a11y-contrast__results {
+	max-width: 900px;
+}
+
+/* ---------- Reports, export, statement ---------- */
+
+.assist-a11y-export {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.assist-a11y-pagination {
+	margin: 12px 0;
+}
+
+.assist-a11y-pagination .page-numbers {
+	display: inline-block;
+	padding: 4px 8px;
+}
+
+.assist-a11y-pagination .current {
+	font-weight: 600;
+}
+
+.assist-a11y-statement-preview {
+	background: #fff;
+	border: 1px solid var(--assist-a11y-border);
+	max-width: 70em;
+	padding: 4px 18px;
+}
+
+.assist-a11y-danger {
+	border-color: var(--assist-a11y-error);
+}
+
+.assist-a11y-reset {
+	border-top: 1px solid var(--assist-a11y-border);
+	padding: 6px 0 10px;
+}
+
+.assist-a11y-reset:first-of-type {
+	border-top: 0;
+}
+
+.assist-a11y-reset h3 {
+	margin: 10px 0 4px;
+}
+
+/* ---------- Classic editor meta box and media column ---------- */
+
+.assist-a11y-metabox__list {
+	margin: 0 0 8px;
+}
+
+.assist-a11y-metabox__list li {
+	margin-bottom: 6px;
+}
+
+.assist-a11y-media-flag {
+	color: var(--assist-a11y-warning);
+	font-weight: 600;
+}
+
+/* ---------- Modes and preferences ---------- */
+
+@media (forced-colors: active) {
+	.assist-a11y-badge,
+	.assist-a11y-risk,
+	.assist-a11y-card a,
+	.assist-a11y-panel,
+	.assist-a11y-fix {
+		border-color: CanvasText;
+	}
+
+	.assist-a11y-note {
+		border-left-color: CanvasText;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.assist-a11y-wrap *,
+	.assist-a11y-wrap *::before,
+	.assist-a11y-wrap *::after {
+		scroll-behavior: auto !important;
+		transition: none !important;
+	}
+}
+
+@media print {
+	#adminmenumain,
+	#wpadminbar,
+	#wpfooter,
+	.assist-a11y-wrap .notice,
+	.assist-a11y-wrap .page-title-action,
+	.assist-a11y-export,
+	.assist-a11y-pagination {
+		display: none !important;
+	}
+
+	#wpcontent {
+		margin-left: 0 !important;
+	}
+
+	.assist-a11y-panel,
+	.assist-a11y-card a {
+		break-inside: avoid;
+	}
+}

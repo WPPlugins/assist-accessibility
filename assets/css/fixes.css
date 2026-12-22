@@ -1,0 +1,42 @@
+/**
+ * Assist Accessibility - front-end fix styles.
+ * Loaded only when an enabled fix needs it.
+ */
+
+.assist-a11y-sr-only,
+.assist-a11y-skip-link:not(:focus) {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute !important;
+	white-space: nowrap;
+	width: 1px;
+	word-wrap: normal !important;
+}
+
+.assist-a11y-skip-link:focus {
+	background: #fff;
+	border: 2px solid #4f46e5;
+	border-radius: 4px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+	color: #1e1b4b;
+	display: block;
+	font: 600 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	left: 8px;
+	outline: 3px solid #1e1b4b;
+	outline-offset: 2px;
+	padding: 12px 20px;
+	position: fixed !important;
+	text-decoration: underline;
+	top: 8px;
+	z-index: 100000;
+}
+
+[dir="rtl"] .assist-a11y-skip-link:focus {
+	left: auto;
+	right: 8px;
+}
